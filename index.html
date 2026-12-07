@@ -3,576 +3,117 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="index,follow">
+<title>Dylan Becchetti, mechanical engineer: operations and systems</title>
+<meta name="description" content="Mechanical engineer who finds where work gets stuck and builds the fix. Case studies from Cardinal Glass, a Lehigh capstone, Formsby, Operalith and Midas. Seeking U.S. remote work from January 2027.">
 <link rel="canonical" href="https://formsby-systems.github.io/engineering-portfolio/">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Dylan Becchetti · Mechanical Engineering &amp; Software">
-<meta property="og:description" content="Midas research systems, Operalith, manufacturing tools and kinetic mechanical design.">
+<meta property="og:title" content="Dylan Becchetti, mechanical engineer: operations and systems">
+<meta property="og:description" content="Mechanical engineer who finds where work gets stuck and builds the fix. Case studies from Cardinal Glass, a Lehigh capstone, Formsby, Operalith and Midas. Seeking U.S. remote work from January 2027.">
 <meta property="og:url" content="https://formsby-systems.github.io/engineering-portfolio/">
-<meta property="og:image" content="https://formsby-systems.github.io/engineering-portfolio/assets/portfolio-social.png">
-<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-<meta name="theme-color" content="#172a37">
-<meta name="description" content="Dylan Becchetti's engineering portfolio: Midas Futures, Operalith, Cardinal Glass and mechanical design at Lehigh.">
-<title>Dylan Becchetti · Engineering Portfolio</title>
-<link rel="stylesheet" href="site.css?v=20261111-recruiter">
-<link rel="stylesheet" href="creative.css?v=20261118-chapter-links">
-<script src="site.js?v=20261117-cardinal-formsby" defer></script>
+<meta property="og:image" content="https://formsby-systems.github.io/engineering-portfolio/assets/wilbur-poster.jpg">
+<link rel="icon" href="assets/mark.svg">
+<link rel="preload" href="assets/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<a class="skip" href="#work">Skip to selected work</a>
-<header class="bar">
-  <a class="brand" href="#top"><span class="stamp" aria-hidden="true"><svg viewBox="0 0 32 32" width="32" height="32"><path d="M14 3h4v5h-4zm0 21h4v5h-4zM3 14h5v4H3zm21 0h5v4h-5z" fill="currentColor"/><circle cx="16" cy="16" r="9" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="16" cy="16" r="2" fill="currentColor"/></svg></span><span>Dylan Becchetti</span></a>
-  <nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="resume.pdf">Résumé</a><button class="light-switch" data-light-switch aria-pressed="false" hidden><svg aria-hidden="true" viewBox="0 0 16 16" width="14" height="14"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor"/><path d="M8 2a6 6 0 0 1 0 12Z" fill="currentColor"/></svg> <span data-light-label>Night mode</span></button></nav>
-</header>
-<div class="reading-progress" aria-hidden="true"></div>
-<main id="top">
-<section class="hero" aria-labelledby="hero-title">
-  <div class="hero-sticky">
-    <div class="hero-scene">
-      <div class="hero-copy">
-        <h1 id="hero-title">Dylan <br>Becchetti</h1>
-        <p class="intro">Engineering software. <br>Mechanical design.</p>
-        <p class="hero-story">I’m finishing mechanical engineering at Lehigh. The gears here are from the OpenSCAD model I built for our capstone. At Cardinal Glass, my favorite project was a tracker my coworkers opened at the end of every shift. I’m drawn to work that makes it from my desk into someone else’s hands.</p>
-        <div class="hero-cta"><a class="primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a><a href="resume.pdf">View résumé ↗</a><a href="mailto:dylanbecc123@gmail.com">Email me</a></div>
-        <p class="availability">Seeking U.S. remote work · Available January 2027</p>
-      </div>
-      <figure class="hero-figure">
-        <div class="stage-label"><span>Wilbur Powerhouse</span><span>Nov 2 CAD motion study</span></div>
-        <div class="hero-stage" data-stage>
-          <img src="assets/wilbur-poster.jpg" alt="Wilbur Powerhouse CAD assembly: a large outer ring surrounding six planet gears with hanging signs." width="1120" height="840" fetchpriority="high">
-          <div class="stage-annotations" data-annotations hidden>
-            <svg viewBox="0 0 400 300" aria-hidden="true">
-              <path d="M69 48h35l-20 76M307 39h-22l-8 30M329 240h-36l-36-26" />
-              <circle cx="84" cy="124" r="3"/><circle cx="277" cy="69" r="3"/><circle cx="257" cy="214" r="3"/>
-            </svg>
-            <span class="part-ring">Outer ring</span><span class="part-drive">Drive pinion</span><span class="part-sign">Hanging sign</span>
-          </div>
-          <video data-drive poster="assets/wilbur-poster.jpg" src="assets/wilbur-drive.mp4" muted playsinline preload="none" hidden aria-label="Ring-driven motion from the November 2 Wilbur CAD model"></video>
-        </div>
-        <figcaption class="stage-foot">
-          <div class="stage-caption"><span data-note>Scroll to turn the gear assembly</span><a href="#wilbur-fabrication">See the gears we cut ↓</a></div>
-          <div class="motion-tools" data-controls hidden><button type="button" data-play>Play</button><details class="motion-settings"><summary>Motion controls</summary><div class="drive"><label for="drive-position">Motion position</label><input type="range" id="drive-position" min="0" max="100" value="0"><output data-position for="drive-position">00%</output><button type="button" data-scroll-mode aria-pressed="true">Scroll sync</button><button type="button" data-label-parts aria-pressed="false">Label gears</button></div></details></div>
-        </figcaption>
-      </figure>
-    </div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="name" href="index.html">Dylan Becchetti</a><nav aria-label="Main"><a href="index.html#work">Work</a><a href="index.html#looking">What I want</a><a href="index.html#contact">Contact</a><a class="resume" href="resume.pdf">Résumé</a></nav></header>
+<main id="main">
+<section class="hero">
+  <div>
+    <h1>I find where work gets stuck, then build the fix.</h1>
+    <p class="lede">I’m a mechanical engineer with three summers at Cardinal Glass. I design hardware in CAD and build the software around real work: production reporting, workflows and test systems.</p>
+    <p class="avail">Finishing at Lehigh. Looking for remote work starting January 2027.</p>
+    <p class="actions"><a class="button" href="resume.pdf">Read my résumé</a><a href="mailto:dylanbecc123@gmail.com">Email me</a></p>
   </div>
+  <figure>
+    <video id="gears" muted loop playsinline controls preload="metadata" poster="assets/wilbur-poster.jpg" aria-label="Rotating CAD view of the capstone planetary gear assembly">
+      <source src="assets/wilbur-review-turntable.mp4" type="video/mp4">
+    </video>
+    <figcaption>The planetary gear train I modeled for our capstone sculpture.</figcaption>
+  </figure>
 </section>
-
-<div class="work-strip" id="work">
-  <nav aria-label="Selected work" class="work-index">
-    <div>
-      <h2>Manufacturing &amp; design</h2>
-      <a href="#experience"><strong>Cardinal Glass</strong><small>The production tracker we used in shift debriefs</small></a>
-      <a href="#wilbur"><strong>Kinetic Wilbur</strong><small>Public art built around a visible mechanism</small></a>
-    </div>
-    <div>
-      <h2>Software &amp; research</h2>
-      <a href="#midas"><strong>Midas Futures</strong><small>Testing strategies against costs and account rules</small></a>
-      <a href="#production"><strong>Scanned Leverage and Optimized Production</strong><small>From gameplay research to original prototypes</small></a>
-      <a href="#operalith"><strong>Operalith</strong><small>One workspace from customer request to finished job</small></a>
-      <a href="#formsby"><strong>Formsby</strong><small>One request, a private shortlist across sources</small></a>
-    </div>
-  </nav>
-</div>
-
-<section class="chapter experience" id="experience" aria-labelledby="experience-title">
-  <div class="frame">
-    <div class="cardinal-opening">
-    <div class="chapter-head">
-      <div><h2 id="experience-title">Cardinal Glass</h2><p class="chapter-context">Three summer internships, 2023–2025</p></div>
-      <div class="case-prose">
-        <p class="deck">My coworkers in R&amp;D used the tracker I built in their daily shift debrief. I built a separate weekly Scorecard around the workbooks people already used. Picking a week pulled the right defect records from a log of more than 10,000 units and brought production, yield and work orders into the same review.</p>
-        <p>When a yield lookup skipped readings, I fixed it to use every date in the week. I also changed how people navigated the report so they could open the original cells with their formulas and comments intact.</p>
-      </div>
-    </div>
-    <section class="project-explorer cardinal-explorer" id="cardinal-explore" data-explorer aria-labelledby="cardinal-explore-title">
-      <div class="explorer-intro">
-        <div><p class="explorer-note">Weekly operations scorecard · Fictional records</p><h3 id="cardinal-explore-title">Weekly Scorecard</h3></div>
-        <p>Weekly reporting meant finding the right records, copying counts and checking calculations across existing workbooks. I built around those files so people could keep their familiar worksheets, choose the reporting week and follow the numbers back to their source.</p>
-      </div>
-      <div class="explorer-controls" role="group" aria-label="Explore the Cardinal scorecard" hidden>
-        <button type="button" aria-controls="cardinal-quality" aria-pressed="true">Quality by week</button>
-        <button type="button" aria-controls="cardinal-time" aria-pressed="false">Production time</button>
-        <button type="button" aria-controls="cardinal-reports" aria-pressed="false">Connected reports</button>
-      </div>
-      <div id="cardinal-quality" class="explorer-panel" data-explorer-panel>
-        <div class="cardinal-panel-heading"><div><h4>Turn date-coded IDs into a weekly defect report</h4><p>The source quality log held more than 10,000 unit records. Each ID contained its production date, so a selected week could determine which records to count.</p></div><label for="cardinal-week">Try a reporting week <select id="cardinal-week" disabled><option value="0">June 5–11, 2025</option><option value="1">June 12–18, 2025</option><option value="2">June 19–25, 2025 · empty</option></select></label></div>
-        <div id="cardinal-quality-output" aria-live="polite" aria-atomic="true">
-          <div class="quality-trace">
-            <div class="quality-input"><h4>Inspection log</h4><p class="trace-caption">A few of the 84 fictional source records. The report counts the full selected week.</p>
-              <table class="evidence-table source-records"><caption>UID → production date → primary defect</caption><thead><tr><th scope="col">Unit / date</th><th scope="col">Inspection</th></tr></thead><tbody>
-                <tr><th scope="row"><code>250605001</code><small>June 5 · in week</small></th><td>Fail · Particle — Surface<small>Secondary: Particle — Edge</small></td></tr>
-                <tr><th scope="row"><code>250605006</code><small>June 5 · in week</small></th><td>Fail · Coating — Pinholes</td></tr>
-                <tr><th scope="row"><code>250605002</code><small>June 5 · in week</small></th><td>Pass<small>Still in the inspected denominator</small></td></tr>
-                <tr class="outside-week"><th scope="row"><code>250612001</code><small>June 12 · outside week</small></th><td>Excluded from this week</td></tr>
-              </tbody></table><p class="trace-caption">Select by the date inside each UID. Count each failed unit’s primary defect once.</p>
-            </div>
-            <div class="quality-report"><h4>June 5–11 report</h4>
-              <dl class="cardinal-metrics"><div><dt>Inspected</dt><dd>42</dd></div><div><dt>Failed</dt><dd>12</dd></div><div><dt>Primary particle</dt><dd>6</dd></div></dl>
-              <table class="evidence-table defect-bars"><caption>Primary defects, highest count first</caption><thead><tr><th scope="col">Defect</th><th scope="col">Count / failures</th></tr></thead><tbody>
-                <tr><th scope="row">Particle — Surface</th><td><span class="count-bar" style="--count-share:50%">6 · 50.0%</span></td></tr>
-                <tr><th scope="row">Coating — Pinholes</th><td><span class="count-bar" style="--count-share:25%">3 · 25.0%</span></td></tr>
-                <tr><th scope="row">Handling — Scratch</th><td><span class="count-bar" style="--count-share:25%">3 · 25.0%</span></td></tr>
-              </tbody></table>
-              <p class="explorer-result">Particle failures: <strong>14.3% of inspected units</strong>, or <strong>50.0% of failed units</strong>. The denominator changes the meaning.</p>
-            </div>
-          </div>
-        </div>
-        <details class="cardinal-source-detail"><summary>Follow one source record into the report</summary><p><code>250605001</code> means <strong>June 5, 2025 · unit 001</strong>. This fictional failed unit has “Particle — Surface” as its primary defect and “Particle — Edge” as a second defect. The retained report counts the primary defect once. An earlier experiment counted all three defect fields and grouped families; that was a different report version.</p></details>
-        <p class="explorer-foot">The defect report ranked the primary defect counts from largest to smallest. These 84 example units are fictional; the 10,000+ figure describes the original source log.</p>
-      </div>
-      <div id="cardinal-time" class="explorer-panel" data-explorer-panel>
-        <h4>Production time</h4>
-        <p>If recorded downtime already includes the gap before the first production event, subtracting all of it from the observed span understates line time. The documented rule allocates downtime to a late start, then an early stop, and subtracts what remains.</p>
-        <ol class="run-history cardinal-shift"><li><strong>06:00 → 17:30</strong><span>Target shift</span></li><li><strong>08:00 → 17:15</strong><span>Actual span: 555 minutes</span></li><li><strong>120 minutes</strong><span>Late-start gap</span></li><li><strong>15 minutes</strong><span>Early stop: below the 30-minute threshold</span></li></ol>
-        <label class="cardinal-downtime-control" for="cardinal-downtime">Try recorded downtime (minutes) <input id="cardinal-downtime" type="number" disabled min="0" max="1440" step="1" value="150" inputmode="numeric"></label>
-        <div id="cardinal-time-output" aria-live="polite" aria-atomic="true"><dl class="cardinal-metrics"><div><dt>Allocated to late start</dt><dd>120 min</dd></div><div><dt>Remaining downtime</dt><dd>30 min</dd></div><div><dt>Reported line time</dt><dd>8.75 hr</dd></div></dl><p class="explorer-result">555 minutes − 30 minutes = <strong>525 minutes of reported line time.</strong></p></div>
-        <p class="explorer-foot">Fictional shift. Gaps qualify only when greater than 30 minutes; the full qualifying gap can receive downtime. Allocation is capped by recorded downtime, and line time cannot go below zero. The example applies the documented reporting rule.</p>
-      </div>
-      <div id="cardinal-reports" class="explorer-panel" data-explorer-panel>
-        <h4>Connect the dates without rebuilding everyone's worksheets</h4>
-        <table class="evidence-table"><caption>Three more connections in the weekly system</caption><thead><tr><th scope="col">Source</th><th scope="col">Reporting problem</th><th scope="col">What I worked on</th></tr></thead><tbody><tr><th scope="row">Yield workbook</th><td>One week can contain several observations.</td><td>Match all dates within the week and average their percentages.</td></tr><tr><th scope="row">End-of-day report</th><td>Weekly blocks extend across hundreds of columns.</td><td>Navigate to the selected week in place, preserving formulas and comments.</td></tr><tr><th scope="row">Work-order log</th><td>Due dates and status highlights change during the week.</td><td>Classify delivery risk for the active week while preserving previous weeks.</td></tr></tbody></table>
-        <figure class="yield-trace"><figcaption>Yield calculation · fictional readings, documented date-range rule</figcaption><div class="yield-readings"><span>June 5<strong>88%</strong></span><span>June 8<strong>94%</strong></span><span>June 11<strong>91%</strong></span><span>June 12<strong>97%</strong><small>Outside week</small></span></div><p><strong>June 5–11 → (88 + 94 + 91) ÷ 3 = 91.0%</strong><br>The old row-position lookup missed additional readings. The corrected formula uses both boundary dates and fixed source columns. This averages recorded percentages, not unit-weighted yield.</p></figure>
-        <details class="cardinal-source-detail"><summary>See a delivery-rule edge case</summary><p>A fictional order due two days ago enters the <strong>Late</strong> bucket if unhighlighted. Under the later documented rule, a highlighted order is excluded from the first three risk buckets. An order due more than 28 days away enters <strong>On time</strong> regardless of highlighting. “On time” is a planning category, not evidence of shipment.</p></details>
-        <p class="explorer-foot">Three working selectors navigated EOD weeks, scorecard weeks and defect-report periods. Scheduled refresh was unreliable, so a saved week reflects its last successful update.</p>
-      </div>
-      <p class="explorer-foot">This reconstructs the weekly system. I built a separate tracker for the daily R&amp;D debrief. <a href="assets/cardinal-demo.html">Open the full reconstruction and source records →</a></p>
-    </section>
-    </div>
-    <ol class="internships" aria-label="Cardinal internships by summer">
-      <li><strong>2023</strong><div><h3>Engineering</h3><p>Rotated through maintenance, quality and R&amp;D. Inspected units, analyzed data in Minitab, drafted equipment layouts in AutoCAD and contributed to design failure mode reviews.</p></div></li>
-      <li><strong>2024</strong><div><h3>Continuous improvement</h3><p>Wrote illustrated build instructions for customer samples, planned spare-parts organization and signage across 14 warehouse locations, and measured cleanroom airflow with a capture hood and micromanometer.</p></div></li>
-      <li><strong>2025</strong><div><h3>Continuous improvement</h3><p>Built Excel/VBA reporting for the R&amp;D line and worked with engineers and operators to bring daily production data into the shift debrief.</p></div></li>
-    </ol>
-    <div class="artifact-pair cardinal-artifacts">
-      <figure class="visual artifact-view"><a href="assets/cardinal-inventory-view.svg"><img src="assets/cardinal-inventory-view.svg" loading="lazy" width="1480" height="820" alt="Reconstructed purchasing log and inventory master shown side by side."></a><figcaption>Purchasing reconstruction. I standardized part IDs and flagged duplicates and missing inventory records so the order log could pull the right description. Maintenance could sort recurring purchases in its own view while purchasing kept the original order log.</figcaption></figure>
-      <figure class="visual artifact-view"><a href="assets/cardinal-airflow.svg"><img src="assets/cardinal-airflow.svg" loading="lazy" width="1120" height="620" alt="Reconstructed airflow measurements showing increases and decreases across outlets despite a small change in the average."></a><figcaption>Airflow reconstruction. I measured cleanroom outlets with a capture hood and micromanometer and compared follow-up readings with the same outlets’ earlier measurements. I traced a misleading loss reading to blank follow-up cells being treated as zero. The reconstruction leaves untested outlets blank and shows opposing changes that the paired average could hide.</figcaption></figure>
-    </div>
-    <p class="case-foot">The figures use fictional records. The interactive demo reconstructs the weekly reporting system, which is documented in more detail than the daily debrief tracker.</p>
+<section id="work" class="work">
+  <h2>Selected work</h2>
+  <article class="project">
+  <div class="media"><div class="mock" role="img" aria-label="Example weekly report built from fictional records: 42 units inspected, 12 failed"><p class="mock-head"><strong>Week of June 5</strong><span>42 inspected, 12 failed</span></p><div class="bar"><span>Particle, surface</span><i style="width:100%"></i><b>6</b></div><div class="bar"><span>Coating, pinholes</span><i style="width:50%"></i><b>3</b></div><div class="bar"><span>Handling, scratch</span><i style="width:50%"></i><b>3</b></div><p class="mock-note">Fictional records showing how the report works</p></div></div>
+  <div class="text">
+    <h3><a href="cardinal.html">Cardinal Glass</a></h3>
+    <p class="kind">Three summer engineering internships, 2023 to 2025</p>
+    <dl class="pfr">
+      <dt>Problem</dt><dd>Weekly manufacturing reviews meant hunting through several workbooks and copying numbers by hand.</dd>
+      <dt>What I did</dt><dd>Built a daily production tracker and a weekly scorecard in Excel/VBA around the files people already used.</dd>
+      <dt class="r">Result</dt><dd class="r">Coworkers used the tracker in their end-of-shift debrief. The scorecard ranks defects from a log of more than 10,000 units.</dd>
+    </dl>
+    <p><a class="more" href="cardinal.html">Read the Cardinal Glass case study</a></p>
   </div>
+</article><article class="project">
+  <div class="media"><img class="shot" src="assets/wilbur-cnc-gears-840.webp" alt="CNC-cut plywood ring gear, sun gear and six planet gears laid out before assembly" loading="lazy"></div>
+  <div class="text">
+    <h3><a href="wilbur.html">Kinetic Wilbur</a></h3>
+    <p class="kind">Year-long Lehigh capstone team, 2026. I led the mechanical CAD.</p>
+    <dl class="pfr">
+      <dt>Problem</dt><dd>Make an 80-inch geared sculpture that hangs overhead, runs quietly and can be built in a university shop.</dd>
+      <dt>What I did</dt><dd>Modeled the planetary train in OpenSCAD and revised the carrier, ring and drive as tests exposed problems.</dd>
+      <dt class="r">Result</dt><dd class="r">Gears cut and the first planet unit assembled. Installation is still ahead.</dd>
+    </dl>
+    <p><a class="more" href="wilbur.html">Read the Kinetic Wilbur case study</a></p>
+  </div>
+</article><article class="project">
+  <div class="media"><img src="assets/formsby-watch.webp" alt="Formsby sample watch: a brief for a silver locket and a five-day log with a new match, a skipped repeat and a price drop" loading="lazy"></div>
+  <div class="text">
+    <h3><a href="formsby.html">Formsby</a></h3>
+    <p class="kind">My product, live at formsby.org</p>
+    <dl class="pfr">
+      <dt>Problem</dt><dd>Finding a specific place, car or item means re-checking the same sites every day.</dd>
+      <dt>What I did</dt><dd>Built a service that takes the request once, checks sources and reports only what changed.</dd>
+      <dt class="r">Result</dt><dd class="r">A free first check and a five-day demo are public. No customers or revenue yet.</dd>
+    </dl>
+    <p><a class="more" href="formsby.html">Read the Formsby case study</a></p>
+  </div>
+</article><article class="project">
+  <div class="media"><img src="assets/operalith-home.jpg" alt="Operalith homepage showing a planner, project board and inventory in one workspace" loading="lazy"></div>
+  <div class="text">
+    <h3><a href="operalith.html">Operalith</a></h3>
+    <p class="kind">My product, public demo at operalith.com</p>
+    <dl class="pfr">
+      <dt>Problem</dt><dd>A customer request gets retyped into a to-do list, a spreadsheet and a message, and the original gets lost.</dd>
+      <dt>What I did</dt><dd>Built a workspace where the request, project, tasks and supplies stay linked, with safe undo.</dd>
+      <dt class="r">Result</dt><dd class="r">Public demo and an invited solo pilot. No customers or revenue yet.</dd>
+    </dl>
+    <p><a class="more" href="operalith.html">Read the Operalith case study</a></p>
+  </div>
+</article><article class="project">
+  <div class="media"><svg class="chart wide" viewBox="0 0 720 300" role="img" aria-label="Cumulative net result, trade by trade: ends at +$8,404 after 356 trades"><line x1="56" x2="654" y1="243.1" y2="243.1" class="axis"/><text x="48" y="247.1" text-anchor="end">$0</text><line x1="56" x2="654" y1="185.8" y2="185.8" class="grid"/><text x="48" y="189.8" text-anchor="end">$2,500</text><line x1="56" x2="654" y1="128.5" y2="128.5" class="grid"/><text x="48" y="132.5" text-anchor="end">$5,000</text><line x1="56" x2="654" y1="71.3" y2="71.3" class="grid"/><text x="48" y="75.3" text-anchor="end">$7,500</text><line x1="56" x2="654" y1="14.0" y2="14.0" class="grid"/><text x="48" y="18.0" text-anchor="end">$10,000</text><path d="M56.0,243.1 L57.7,240.9 L59.4,246.3 L61.0,245.1 L62.7,244.9 L64.4,244.6 L66.1,243.3 L67.8,246.3 L69.4,244.3 L71.1,241.5 L72.8,240.6 L74.5,240.6 L76.2,239.9 L77.8,239.9 L79.5,237.1 L81.2,237.1 L82.9,235.5 L84.6,236.3 L86.2,236.1 L87.9,238.5 L89.6,239.1 L91.3,229.6 L93.0,223.6 L94.6,219.9 L96.3,222.4 L98.0,217.9 L99.7,212.3 L101.4,209.8 L103.0,211.5 L104.7,212.9 L106.4,208.8 L108.1,204.6 L109.8,203.2 L111.4,198.4 L113.1,193.8 L114.8,193.2 L116.5,199.6 L118.2,199.9 L119.8,198.1 L121.5,190.1 L123.2,192.2 L124.9,186.2 L126.6,189.0 L128.2,195.1 L129.9,192.3 L131.6,193.6 L133.3,191.8 L134.9,193.0 L136.6,194.8 L138.3,199.7 L140.0,202.0 L141.7,200.5 L143.3,205.5 L145.0,204.7 L146.7,210.2 L148.4,207.5 L150.1,204.0 L151.7,202.2 L153.4,196.0 L155.1,200.1 L156.8,197.6 L158.5,183.3 L160.1,188.0 L161.8,186.4 L163.5,175.0 L165.2,175.1 L166.9,172.6 L168.5,171.3 L170.2,175.0 L171.9,175.0 L173.6,180.5 L175.3,182.1 L176.9,182.8 L178.6,184.9 L180.3,181.3 L182.0,178.3 L183.7,179.5 L185.3,181.5 L187.0,174.1 L188.7,172.7 L190.4,172.6 L192.1,174.6 L193.7,174.1 L195.4,172.1 L197.1,169.0 L198.8,174.3 L200.5,172.0 L202.1,165.4 L203.8,165.1 L205.5,164.0 L207.2,165.9 L208.9,166.4 L210.5,165.4 L212.2,165.4 L213.9,166.7 L215.6,160.9 L217.3,162.3 L218.9,168.7 L220.6,171.9 L222.3,164.8 L224.0,163.7 L225.7,169.1 L227.3,166.2 L229.0,172.1 L230.7,171.0 L232.4,172.4 L234.1,173.4 L235.7,174.1 L237.4,174.9 L239.1,169.2 L240.8,175.5 L242.5,172.4 L244.1,169.5 L245.8,163.2 L247.5,166.2 L249.2,172.0 L250.9,171.8 L252.5,165.3 L254.2,162.4 L255.9,165.2 L257.6,164.2 L259.3,163.3 L260.9,161.7 L262.6,162.7 L264.3,161.7 L266.0,161.5 L267.7,163.8 L269.3,163.1 L271.0,161.4 L272.7,164.5 L274.4,169.8 L276.1,157.6 L277.7,164.2 L279.4,167.6 L281.1,160.1 L282.8,155.3 L284.4,152.8 L286.1,158.0 L287.8,164.3 L289.5,160.7 L291.2,147.3 L292.8,150.6 L294.5,155.0 L296.2,161.1 L297.9,160.5 L299.6,161.0 L301.2,156.7 L302.9,150.9 L304.6,157.2 L306.3,156.5 L308.0,163.2 L309.6,167.1 L311.3,160.0 L313.0,165.9 L314.7,167.9 L316.4,174.0 L318.0,172.8 L319.7,170.4 L321.4,168.2 L323.1,163.9 L324.8,166.9 L326.4,164.9 L328.1,154.2 L329.8,148.3 L331.5,146.9 L333.2,142.2 L334.8,143.6 L336.5,143.4 L338.2,146.6 L339.9,150.6 L341.6,147.0 L343.2,153.3 L344.9,143.9 L346.6,149.3 L348.3,151.5 L350.0,157.2 L351.6,160.6 L353.3,165.4 L355.0,162.6 L356.7,165.2 L358.4,157.2 L360.0,160.1 L361.7,159.2 L363.4,160.6 L365.1,158.9 L366.8,164.9 L368.4,152.2 L370.1,156.0 L371.8,150.4 L373.5,146.4 L375.2,152.1 L376.8,125.9 L378.5,131.4 L380.2,135.9 L381.9,115.4 L383.6,119.8 L385.2,124.4 L386.9,130.4 L388.6,133.6 L390.3,126.3 L392.0,131.9 L393.6,127.4 L395.3,132.7 L397.0,126.8 L398.7,126.7 L400.4,125.0 L402.0,122.8 L403.7,128.5 L405.4,128.7 L407.1,127.8 L408.8,125.0 L410.4,124.9 L412.1,121.8 L413.8,120.7 L415.5,113.9 L417.2,115.4 L418.8,120.7 L420.5,122.9 L422.2,117.3 L423.9,119.5 L425.6,116.7 L427.2,122.5 L428.9,120.9 L430.6,126.8 L432.3,131.7 L433.9,127.9 L435.6,135.2 L437.3,132.6 L439.0,137.3 L440.7,130.9 L442.3,132.3 L444.0,136.7 L445.7,140.7 L447.4,143.6 L449.1,142.2 L450.7,147.6 L452.4,142.5 L454.1,137.6 L455.8,143.1 L457.5,132.6 L459.1,139.2 L460.8,138.1 L462.5,139.9 L464.2,138.2 L465.9,139.6 L467.5,139.8 L469.2,135.6 L470.9,132.8 L472.6,136.9 L474.3,138.2 L475.9,139.9 L477.6,137.0 L479.3,133.6 L481.0,131.8 L482.7,132.3 L484.3,131.8 L486.0,129.7 L487.7,131.2 L489.4,126.8 L491.1,123.8 L492.7,121.8 L494.4,123.4 L496.1,123.5 L497.8,124.7 L499.5,128.1 L501.1,130.2 L502.8,128.6 L504.5,129.5 L506.2,125.8 L507.9,120.0 L509.5,118.8 L511.2,114.8 L512.9,111.8 L514.6,110.3 L516.3,116.0 L517.9,112.7 L519.6,109.6 L521.3,109.7 L523.0,110.7 L524.7,105.6 L526.3,93.6 L528.0,94.3 L529.7,81.3 L531.4,79.6 L533.1,79.9 L534.7,84.1 L536.4,84.1 L538.1,80.8 L539.8,78.6 L541.5,67.6 L543.1,68.2 L544.8,70.2 L546.5,68.2 L548.2,67.3 L549.9,65.9 L551.5,64.7 L553.2,63.5 L554.9,60.5 L556.6,57.0 L558.3,56.1 L559.9,55.1 L561.6,61.7 L563.3,59.7 L565.0,59.1 L566.7,59.0 L568.3,55.4 L570.0,57.3 L571.7,58.6 L573.4,59.1 L575.1,55.9 L576.7,52.2 L578.4,52.7 L580.1,54.5 L581.8,59.8 L583.4,64.7 L585.1,63.4 L586.8,68.6 L588.5,71.6 L590.2,68.2 L591.8,68.3 L593.5,61.4 L595.2,58.7 L596.9,61.6 L598.6,59.7 L600.2,58.5 L601.9,65.3 L603.6,66.1 L605.3,62.8 L607.0,62.1 L608.6,60.9 L610.3,53.4 L612.0,50.4 L613.7,49.9 L615.4,46.6 L617.0,52.6 L618.7,42.3 L620.4,46.5 L622.1,44.7 L623.8,36.8 L625.4,42.5 L627.1,45.9 L628.8,40.1 L630.5,44.8 L632.2,50.6 L633.8,48.4 L635.5,50.0 L637.2,49.8 L638.9,50.8 L640.6,48.9 L642.2,48.6 L643.9,51.3 L645.6,50.7 L647.3,47.7 L649.0,54.1 L650.6,48.8 L652.3,54.8 L654.0,50.6" fill="none" stroke="#2451c7" stroke-width="2" stroke-linejoin="round"/><circle cx="654.0" cy="50.6" r="4.5" fill="#2451c7" stroke="#fff" stroke-width="2"/><text class="strong" x="663.0" y="54.6">+$8,404</text><text x="56.0" y="288" text-anchor="middle">0</text><text x="224.0" y="288" text-anchor="middle">100</text><text x="392.0" y="288" text-anchor="middle">200</text><text x="559.9" y="288" text-anchor="middle">300</text><text x="654.0" y="288" text-anchor="middle">trade 356</text><line class="cross" x1="0" x2="0" y1="14" y2="266"/><circle class="dot" r="4" fill="#2451c7"/><rect class="hit" x="56" y="14" width="598" height="252" fill="transparent" data-points="[0, 96.78, -139.94, -88.66, -80.88, -67.1, -7.32, -138.04, -52.76, 67.52, 106.8, 108.58, 137.86, 139.14, 261.92, 261.2, 332.98, 295.76, 305.54, 198.82, 173.6, 590.88, 851.16, 1012.94, 901.72, 1100.5, 1344.28, 1452.56, 1376.84, 1319.62, 1496.9, 1680.68, 1740.46, 1948.74, 2152.52, 2177.3, 1897.58, 1886.36, 1963.64, 2312.42, 2220.2, 2485.48, 2359.76, 2096.54, 2216.82, 2158.6, 2239.88, 2185.66, 2105.94, 1894.22, 1793.0, 1860.28, 1639.06, 1675.34, 1433.62, 1551.9, 1704.18, 1783.96, 2053.74, 1878.52, 1984.3, 2611.08, 2404.86, 2472.64, 2972.92, 2967.2, 3077.98, 3134.76, 2971.04, 2973.32, 2730.6, 2664.38, 2630.66, 2539.44, 2695.22, 2827.5, 2774.28, 2688.56, 3009.34, 3074.62, 3076.9, 2989.68, 3009.96, 3098.74, 3236.02, 3003.3, 3104.58, 3389.36, 3404.14, 3451.42, 3368.7, 3346.98, 3393.26, 3391.54, 3336.32, 3586.1, 3525.38, 3247.16, 3108.94, 3418.72, 3463.5, 3230.28, 3354.56, 3100.34, 3145.62, 3085.9, 3042.68, 3011.46, 2977.74, 3223.52, 2950.8, 3086.08, 3212.86, 3487.64, 3356.92, 3104.2, 3112.98, 3396.76, 3520.54, 3397.82, 3443.1, 3482.88, 3552.66, 3509.44, 3551.22, 3561.0, 3462.78, 3491.06, 3564.34, 3430.12, 3199.9, 3733.18, 3443.46, 3295.24, 3624.02, 3830.3, 3943.08, 3712.86, 3438.14, 3594.92, 4182.2, 4035.98, 3845.26, 3578.54, 3605.32, 3584.1, 3772.88, 4025.66, 3749.94, 3781.22, 3486.5, 3315.28, 3629.06, 3371.34, 3281.62, 3015.9, 3067.68, 3174.96, 3267.74, 3456.02, 3325.3, 3411.08, 3880.36, 4136.14, 4200.92, 4402.2, 4340.98, 4350.76, 4211.54, 4038.82, 4192.6, 3918.88, 4328.16, 4095.94, 3997.22, 3749.0, 3599.28, 3391.06, 3513.84, 3400.12, 3747.4, 3620.68, 3661.46, 3600.74, 3676.52, 3414.3, 3967.08, 3802.36, 4045.64, 4221.42, 3969.7, 5114.98, 4877.26, 4679.54, 5573.82, 5381.1, 5182.38, 4918.16, 4778.94, 5097.22, 4852.5, 5049.28, 4820.56, 5075.84, 5081.12, 5156.4, 5250.18, 5003.96, 4994.24, 5032.02, 5154.8, 5160.58, 5292.36, 5343.14, 5639.42, 5574.7, 5342.98, 5244.76, 5491.04, 5393.82, 5517.1, 5265.38, 5331.66, 5077.44, 4861.72, 5027.0, 4710.28, 4822.56, 4619.34, 4895.12, 4836.4, 4643.18, 4467.96, 4340.74, 4402.52, 4170.3, 4390.58, 4605.86, 4363.14, 4823.42, 4533.7, 4581.98, 4503.26, 4578.04, 4517.32, 4510.6, 4690.38, 4815.16, 4636.94, 4577.72, 4505.0, 4629.78, 4780.56, 4856.34, 4834.62, 4856.4, 4950.18, 4881.96, 5075.74, 5208.52, 5295.8, 5222.58, 5221.36, 5168.14, 5018.42, 4926.2, 4998.98, 4958.76, 5119.04, 5373.32, 5425.6, 5599.88, 5730.16, 5795.94, 5548.22, 5692.0, 5825.78, 5821.06, 5777.34, 5999.62, 6523.9, 6495.18, 7060.96, 7138.24, 7123.02, 6940.3, 6939.58, 7085.36, 7180.14, 7659.42, 7635.7, 7545.48, 7635.26, 7672.04, 7733.32, 7785.1, 7840.88, 7970.16, 8124.94, 8163.22, 8204.0, 7915.78, 8006.06, 8030.84, 8036.62, 8191.4, 8108.68, 8051.46, 8032.24, 8173.02, 8332.8, 8309.08, 8232.36, 8001.14, 7788.92, 7841.7, 7616.98, 7484.26, 7635.04, 7630.32, 7930.6, 8050.38, 7924.16, 8006.44, 8058.72, 7762.0, 7724.28, 7869.56, 7902.34, 7951.62, 8278.9, 8409.18, 8433.96, 8577.74, 8317.02, 8766.8, 8582.08, 8657.86, 9003.64, 8754.92, 8609.2, 8858.98, 8656.26, 8403.04, 8499.82, 8428.1, 8436.38, 8392.66, 8474.44, 8491.72, 8373.0, 8398.78, 8529.56, 8250.34, 8482.62, 8218.4, 8404.18]" data-ml="56" data-mr="66" data-mt="14" data-mb="34" data-lo="-1000" data-hi="10000"/></svg><svg class="chart narrow" viewBox="0 0 380 270" role="img" aria-label="Cumulative net result, trade by trade: ends at +$8,404 after 356 trades"><line x1="56" x2="314" y1="215.8" y2="215.8" class="axis"/><text x="48" y="219.8" text-anchor="end">$0</text><line x1="56" x2="314" y1="165.4" y2="165.4" class="grid"/><text x="48" y="169.4" text-anchor="end">$2,500</text><line x1="56" x2="314" y1="114.9" y2="114.9" class="grid"/><text x="48" y="118.9" text-anchor="end">$5,000</text><line x1="56" x2="314" y1="64.5" y2="64.5" class="grid"/><text x="48" y="68.5" text-anchor="end">$7,500</text><line x1="56" x2="314" y1="14.0" y2="14.0" class="grid"/><text x="48" y="18.0" text-anchor="end">$10,000</text><path d="M56.0,215.8 L56.7,213.9 L57.4,218.6 L58.2,217.6 L58.9,217.5 L59.6,217.2 L60.3,216.0 L61.1,218.6 L61.8,216.9 L62.5,214.5 L63.2,213.7 L64.0,213.6 L64.7,213.0 L65.4,213.0 L66.1,210.5 L66.9,210.5 L67.6,209.1 L68.3,209.8 L69.0,209.7 L69.8,211.8 L70.5,212.3 L71.2,203.9 L71.9,198.6 L72.7,195.4 L73.4,197.6 L74.1,193.6 L74.8,188.7 L75.6,186.5 L76.3,188.0 L77.0,189.2 L77.7,185.6 L78.5,181.9 L79.2,180.7 L79.9,176.5 L80.6,172.4 L81.4,171.9 L82.1,177.5 L82.8,177.7 L83.5,176.2 L84.3,169.1 L85.0,171.0 L85.7,165.7 L86.4,168.2 L87.2,173.5 L87.9,171.1 L88.6,172.3 L89.3,170.6 L90.1,171.7 L90.8,173.3 L91.5,177.6 L92.2,179.6 L93.0,178.3 L93.7,182.7 L94.4,182.0 L95.1,186.9 L95.9,184.5 L96.6,181.4 L97.3,179.8 L98.0,174.4 L98.8,177.9 L99.5,175.8 L100.2,163.1 L100.9,167.3 L101.7,165.9 L102.4,155.8 L103.1,155.9 L103.8,153.7 L104.6,152.6 L105.3,155.9 L106.0,155.8 L106.7,160.7 L107.5,162.0 L108.2,162.7 L108.9,164.6 L109.6,161.4 L110.4,158.8 L111.1,159.8 L111.8,161.6 L112.5,155.1 L113.3,153.8 L114.0,153.7 L114.7,155.5 L115.4,155.1 L116.2,153.3 L116.9,150.5 L117.6,155.2 L118.3,153.2 L119.1,147.4 L119.8,147.1 L120.5,146.2 L121.2,147.8 L121.9,148.3 L122.7,147.3 L123.4,147.4 L124.1,148.5 L124.8,143.4 L125.6,144.7 L126.3,150.3 L127.0,153.1 L127.7,146.8 L128.5,145.9 L129.2,150.6 L129.9,148.1 L130.6,153.2 L131.4,152.3 L132.1,153.5 L132.8,154.4 L133.5,155.0 L134.3,155.7 L135.0,150.8 L135.7,156.3 L136.4,153.5 L137.2,151.0 L137.9,145.4 L138.6,148.1 L139.3,153.2 L140.1,153.0 L140.8,147.3 L141.5,144.8 L142.2,147.2 L143.0,146.3 L143.7,145.5 L144.4,144.1 L145.1,145.0 L145.9,144.1 L146.6,144.0 L147.3,145.9 L148.0,145.4 L148.8,143.9 L149.5,146.6 L150.2,151.2 L150.9,140.5 L151.7,146.3 L152.4,149.3 L153.1,142.7 L153.8,138.5 L154.6,136.2 L155.3,140.9 L156.0,146.4 L156.7,143.3 L157.5,131.4 L158.2,134.4 L158.9,138.2 L159.6,143.6 L160.4,143.1 L161.1,143.5 L161.8,139.7 L162.5,134.6 L163.3,140.1 L164.0,139.5 L164.7,145.5 L165.4,148.9 L166.2,142.6 L166.9,147.8 L167.6,149.6 L168.3,155.0 L169.1,153.9 L169.8,151.7 L170.5,149.9 L171.2,146.1 L172.0,148.7 L172.7,147.0 L173.4,137.5 L174.1,132.3 L174.9,131.0 L175.6,127.0 L176.3,128.2 L177.0,128.0 L177.8,130.8 L178.5,134.3 L179.2,131.2 L179.9,136.7 L180.7,128.5 L181.4,133.2 L182.1,135.1 L182.8,140.2 L183.6,143.2 L184.3,147.4 L185.0,144.9 L185.7,147.2 L186.4,140.2 L187.2,142.7 L187.9,141.9 L188.6,143.1 L189.3,141.6 L190.1,146.9 L190.8,135.8 L191.5,139.1 L192.2,134.2 L193.0,130.6 L193.7,135.7 L194.4,112.6 L195.1,117.4 L195.9,121.4 L196.6,103.3 L197.3,107.2 L198.0,111.2 L198.8,116.6 L199.5,119.4 L200.2,112.9 L200.9,117.9 L201.7,113.9 L202.4,118.5 L203.1,113.4 L203.8,113.3 L204.6,111.8 L205.3,109.9 L206.0,114.8 L206.7,115.0 L207.5,114.3 L208.2,111.8 L208.9,111.7 L209.6,109.0 L210.4,108.0 L211.1,102.0 L211.8,103.3 L212.5,108.0 L213.3,110.0 L214.0,105.0 L214.7,107.0 L215.4,104.5 L216.2,109.6 L216.9,108.2 L217.6,113.3 L218.3,117.7 L219.1,114.4 L219.8,120.8 L220.5,118.5 L221.2,122.6 L222.0,117.0 L222.7,118.2 L223.4,122.1 L224.1,125.6 L224.9,128.2 L225.6,127.0 L226.3,131.7 L227.0,127.2 L227.8,122.9 L228.5,127.8 L229.2,118.5 L229.9,124.3 L230.7,123.3 L231.4,124.9 L232.1,123.4 L232.8,124.7 L233.6,124.8 L234.3,121.2 L235.0,118.6 L235.7,122.2 L236.5,123.4 L237.2,124.9 L237.9,122.4 L238.6,119.3 L239.4,117.8 L240.1,118.2 L240.8,117.8 L241.5,115.9 L242.3,117.3 L243.0,113.4 L243.7,110.7 L244.4,108.9 L245.2,110.4 L245.9,110.4 L246.6,111.5 L247.3,114.5 L248.1,116.4 L248.8,114.9 L249.5,115.7 L250.2,112.5 L250.9,107.4 L251.7,106.3 L252.4,102.8 L253.1,100.2 L253.8,98.8 L254.6,103.8 L255.3,100.9 L256.0,98.2 L256.7,98.3 L257.5,99.2 L258.2,94.7 L258.9,84.2 L259.6,84.7 L260.4,73.3 L261.1,71.8 L261.8,72.1 L262.5,75.8 L263.3,75.8 L264.0,72.8 L264.7,70.9 L265.4,61.2 L266.2,61.7 L266.9,63.5 L267.6,61.7 L268.3,61.0 L269.1,59.7 L269.8,58.7 L270.5,57.6 L271.2,55.0 L272.0,51.8 L272.7,51.1 L273.4,50.2 L274.1,56.1 L274.9,54.2 L275.6,53.7 L276.3,53.6 L277.0,50.5 L277.8,52.2 L278.5,53.3 L279.2,53.7 L279.9,50.9 L280.7,47.6 L281.4,48.1 L282.1,49.7 L282.8,54.3 L283.6,58.6 L284.3,57.6 L285.0,62.1 L285.7,64.8 L286.5,61.7 L287.2,61.8 L287.9,55.8 L288.6,53.3 L289.4,55.9 L290.1,54.2 L290.8,53.2 L291.5,59.2 L292.3,59.9 L293.0,57.0 L293.7,56.3 L294.4,55.3 L295.2,48.7 L295.9,46.1 L296.6,45.6 L297.3,42.7 L298.1,48.0 L298.8,38.9 L299.5,42.6 L300.2,41.1 L301.0,34.1 L301.7,39.1 L302.4,42.1 L303.1,37.0 L303.9,41.1 L304.6,46.2 L305.3,44.3 L306.0,45.7 L306.8,45.6 L307.5,46.4 L308.2,44.8 L308.9,44.4 L309.7,46.8 L310.4,46.3 L311.1,43.7 L311.8,49.3 L312.6,44.6 L313.3,50.0 L314.0,46.2" fill="none" stroke="#2451c7" stroke-width="2" stroke-linejoin="round"/><circle cx="314.0" cy="46.2" r="4.5" fill="#2451c7" stroke="#fff" stroke-width="2"/><text class="strong" x="323.0" y="50.2">+$8,404</text><text x="56.0" y="258" text-anchor="middle">0</text><text x="128.5" y="258" text-anchor="middle">100</text><text x="200.9" y="258" text-anchor="middle">200</text><text x="314.0" y="258" text-anchor="middle">trade 356</text><line class="cross" x1="0" x2="0" y1="14" y2="236"/><circle class="dot" r="4" fill="#2451c7"/><rect class="hit" x="56" y="14" width="258" height="222" fill="transparent" data-points="[0, 96.78, -139.94, -88.66, -80.88, -67.1, -7.32, -138.04, -52.76, 67.52, 106.8, 108.58, 137.86, 139.14, 261.92, 261.2, 332.98, 295.76, 305.54, 198.82, 173.6, 590.88, 851.16, 1012.94, 901.72, 1100.5, 1344.28, 1452.56, 1376.84, 1319.62, 1496.9, 1680.68, 1740.46, 1948.74, 2152.52, 2177.3, 1897.58, 1886.36, 1963.64, 2312.42, 2220.2, 2485.48, 2359.76, 2096.54, 2216.82, 2158.6, 2239.88, 2185.66, 2105.94, 1894.22, 1793.0, 1860.28, 1639.06, 1675.34, 1433.62, 1551.9, 1704.18, 1783.96, 2053.74, 1878.52, 1984.3, 2611.08, 2404.86, 2472.64, 2972.92, 2967.2, 3077.98, 3134.76, 2971.04, 2973.32, 2730.6, 2664.38, 2630.66, 2539.44, 2695.22, 2827.5, 2774.28, 2688.56, 3009.34, 3074.62, 3076.9, 2989.68, 3009.96, 3098.74, 3236.02, 3003.3, 3104.58, 3389.36, 3404.14, 3451.42, 3368.7, 3346.98, 3393.26, 3391.54, 3336.32, 3586.1, 3525.38, 3247.16, 3108.94, 3418.72, 3463.5, 3230.28, 3354.56, 3100.34, 3145.62, 3085.9, 3042.68, 3011.46, 2977.74, 3223.52, 2950.8, 3086.08, 3212.86, 3487.64, 3356.92, 3104.2, 3112.98, 3396.76, 3520.54, 3397.82, 3443.1, 3482.88, 3552.66, 3509.44, 3551.22, 3561.0, 3462.78, 3491.06, 3564.34, 3430.12, 3199.9, 3733.18, 3443.46, 3295.24, 3624.02, 3830.3, 3943.08, 3712.86, 3438.14, 3594.92, 4182.2, 4035.98, 3845.26, 3578.54, 3605.32, 3584.1, 3772.88, 4025.66, 3749.94, 3781.22, 3486.5, 3315.28, 3629.06, 3371.34, 3281.62, 3015.9, 3067.68, 3174.96, 3267.74, 3456.02, 3325.3, 3411.08, 3880.36, 4136.14, 4200.92, 4402.2, 4340.98, 4350.76, 4211.54, 4038.82, 4192.6, 3918.88, 4328.16, 4095.94, 3997.22, 3749.0, 3599.28, 3391.06, 3513.84, 3400.12, 3747.4, 3620.68, 3661.46, 3600.74, 3676.52, 3414.3, 3967.08, 3802.36, 4045.64, 4221.42, 3969.7, 5114.98, 4877.26, 4679.54, 5573.82, 5381.1, 5182.38, 4918.16, 4778.94, 5097.22, 4852.5, 5049.28, 4820.56, 5075.84, 5081.12, 5156.4, 5250.18, 5003.96, 4994.24, 5032.02, 5154.8, 5160.58, 5292.36, 5343.14, 5639.42, 5574.7, 5342.98, 5244.76, 5491.04, 5393.82, 5517.1, 5265.38, 5331.66, 5077.44, 4861.72, 5027.0, 4710.28, 4822.56, 4619.34, 4895.12, 4836.4, 4643.18, 4467.96, 4340.74, 4402.52, 4170.3, 4390.58, 4605.86, 4363.14, 4823.42, 4533.7, 4581.98, 4503.26, 4578.04, 4517.32, 4510.6, 4690.38, 4815.16, 4636.94, 4577.72, 4505.0, 4629.78, 4780.56, 4856.34, 4834.62, 4856.4, 4950.18, 4881.96, 5075.74, 5208.52, 5295.8, 5222.58, 5221.36, 5168.14, 5018.42, 4926.2, 4998.98, 4958.76, 5119.04, 5373.32, 5425.6, 5599.88, 5730.16, 5795.94, 5548.22, 5692.0, 5825.78, 5821.06, 5777.34, 5999.62, 6523.9, 6495.18, 7060.96, 7138.24, 7123.02, 6940.3, 6939.58, 7085.36, 7180.14, 7659.42, 7635.7, 7545.48, 7635.26, 7672.04, 7733.32, 7785.1, 7840.88, 7970.16, 8124.94, 8163.22, 8204.0, 7915.78, 8006.06, 8030.84, 8036.62, 8191.4, 8108.68, 8051.46, 8032.24, 8173.02, 8332.8, 8309.08, 8232.36, 8001.14, 7788.92, 7841.7, 7616.98, 7484.26, 7635.04, 7630.32, 7930.6, 8050.38, 7924.16, 8006.44, 8058.72, 7762.0, 7724.28, 7869.56, 7902.34, 7951.62, 8278.9, 8409.18, 8433.96, 8577.74, 8317.02, 8766.8, 8582.08, 8657.86, 9003.64, 8754.92, 8609.2, 8858.98, 8656.26, 8403.04, 8499.82, 8428.1, 8436.38, 8392.66, 8474.44, 8491.72, 8373.0, 8398.78, 8529.56, 8250.34, 8482.62, 8218.4, 8404.18]" data-ml="56" data-mr="66" data-mt="14" data-mb="34" data-lo="-1000" data-hi="10000"/></svg></div>
+  <div class="text">
+    <h3><a href="midas.html">Midas</a></h3>
+    <p class="kind">Independent research system, about a year of work</p>
+    <dl class="pfr">
+      <dt>Problem</dt><dd>A backtest that looks profitable can still lose money once costs and account rules apply.</dd>
+      <dt>What I did</dt><dd>Built a Python pipeline that runs experiments, simulates the account around the trades and recovers failed runs.</dd>
+      <dt class="r">Result</dt><dd class="r">One strategy modeled +$8,404 after trading costs over 365 sessions. Simulation only, no money earned.</dd>
+    </dl>
+    <p><a class="more" href="midas.html">Read the Midas case study</a></p>
+  </div>
+</article>
+  <p>Also built: a Python and Luau toolchain for researching Roblox games and assembling original prototypes from shared game rules.</p>
 </section>
-
-<section class="chapter capstone" id="wilbur" aria-labelledby="capstone-title">
-  <div class="frame">
-    <div class="chapter-head">
-      <div><h2 id="capstone-title">Kinetic Wilbur</h2><p class="chapter-context">Year-long Lehigh team capstone, 2026</p></div>
-      <div class="case-prose">
-        <p class="deck">We wanted visitors at Wilbur Powerhouse to see how the sculpture moves. I designed and modeled the exposed planetary gears in OpenSCAD so six signs for Lehigh’s Design Labs can spin and orbit above a classroom. Our team has cut the plywood gears and assembled the first planet unit. The outer gear spans about 80 inches.</p><p>Students, faculty and tour guides helped us turn the idea into requirements for placement, noise, maintenance, cost and what we could make in the shop. When the supports we tried were louder than we wanted, I revised the ring and drive layout around the team’s next design.</p>
-
-      </div>
-    </div>
-    <section class="build-panel wilbur-bridge" id="wilbur-bridge" aria-labelledby="wilbur-bridge-title">
-      <figure class="build-visual">
-        <a href="assets/wilbur-bridge-eye-level.webp"><img src="assets/wilbur-bridge-eye-level.webp" width="1600" height="1150" loading="lazy" alt="Eye-level CAD view from the Wilbur bridge, looking past the railing at the planetary gears and hanging signs above."></a>
-        <figcaption>September Prototype 4 placement study from the Wilbur bridge. The sculpture is modeled at full scale within a simplified room.</figcaption>
-      </figure>
-      <div class="case-prose">
-        <h3 id="wilbur-bridge-title">From the Wilbur bridge</h3>
-        <p>At bridge eye level you can see the gears above the hanging signs. This placement study shows how the sculpture was intended to read from inside Wilbur Powerhouse. The November mechanism views below show how the design developed after this study.</p>
-      </div>
-    </section>
-    <div class="fabrication-spread" id="wilbur-fabrication">
-      <figure class="fabrication-photo"><a href="assets/wilbur-cnc-gears.webp"><picture><source media="(max-width: 760px)" srcset="assets/wilbur-cnc-gears-840.webp"><img src="assets/wilbur-cnc-gears.webp" loading="lazy" width="1500" height="2000" alt="CNC-cut plywood outer ring, central sun and six planet gears laid out on asphalt before assembly."></picture></a><figcaption>Our CNC-cut ring, sun and six planet gears, laid out before assembly. Open the photo to see the full view.</figcaption></figure>
-      <div class="fabrication-margin">
-        <p>Brian Slocum and the team tried steel and nylon ball transfers. Both made more noise than we wanted. Brian favored wheels and suggested a wider plywood band with staggered seams. I carried those changes into the ring, CNC profiles and motor position.</p>
-        <figure><a href="assets/wilbur-ring.webp"><img src="assets/wilbur-ring.webp" loading="lazy" width="1500" height="1050" alt="My November OpenSCAD ring and external drive geometry."></a><figcaption>My ring and drive geometry, 2,020 mm (79.5 in) across. Four identical half-cuts form two layers, with upper seams rotated 90 degrees.</figcaption></figure>
-      </div>
-    </div>
-    <div class="artifact-pair wilbur-artifacts" id="wilbur-exploded">
-      <figure class="visual"><video controls playsinline preload="none" poster="assets/wilbur-review-oblique.webp" aria-label="November 12 rotating CAD review of the Wilbur mechanism"><source src="assets/wilbur-review-turntable.mp4" type="video/mp4"></video><figcaption>November 12 CAD turntable. The camera view rotates around the mechanism.</figcaption></figure>
-      <figure class="visual"><video controls playsinline preload="none" poster="assets/wilbur-review-exploded.webp" aria-label="November 12 exploded CAD review of the Wilbur mechanism"><source src="assets/wilbur-review-exploded.mp4" type="video/mp4"></video><figcaption>November 12 exploded study showing the major groups and how they fit together.</figcaption></figure>
-    </div>
-    <section class="project-explorer wilbur-explorer" id="wilbur-explore" data-explorer aria-labelledby="wilbur-explore-title">
-      <div class="explorer-intro">
-        <div><h3 id="wilbur-explore-title">Sculpture components</h3></div>
-        <p>Explore the full assembly, the parts that carry it, and what changed when we started making it at full scale.</p>
-      </div>
-      <div class="explorer-controls" role="group" aria-label="Explore the Wilbur Powerhouse sculpture" hidden>
-        <button type="button" aria-controls="wilbur-assembly" aria-pressed="true">Full assembly</button>
-        <button type="button" aria-controls="wilbur-carrier" aria-pressed="false">Carrier &amp; supports</button>
-        <button type="button" aria-controls="wilbur-ring" aria-pressed="false">Ring &amp; drive</button>
-        <button type="button" aria-controls="wilbur-unit" aria-pressed="false">Unit One</button>
-      </div>
-      <div id="wilbur-assembly" class="explorer-panel build-panel" data-explorer-panel>
-        <figure class="build-visual"><a href="assets/wilbur-review-sculpture.webp?v=20261118-handoff"><img src="assets/wilbur-review-sculpture.webp?v=20261118-handoff" loading="lazy" width="1600" height="1200" alt="Sculpture concept with six hanging signs under its planetary gears"></a><figcaption>November 12 sculpture concept. The mechanism videos focus on the gears and carrier.</figcaption></figure>
-        <div class="case-prose"><h4>Planetary gear assembly</h4><p>The external pinion drives the outer ring. Six planet gears mesh between that ring and the fixed sun. Each planet turns its sign while the carrier takes all six around the center. We wanted visitors looking up to be able to see where the motion comes from.</p><p><a href="#wilbur-exploded">See the latest rotating and exploded views ↓</a></p></div>
-      </div>
-      <div id="wilbur-carrier" class="explorer-panel build-panel" data-explorer-panel>
-        <figure class="build-visual"><a href="assets/wilbur-review-carrier.webp"><img src="assets/wilbur-review-carrier.webp" loading="lazy" width="1600" height="1200" alt="Paired steel tube arms, welded hub and cable stays"></a><figcaption>November 12 carrier review. The new hub and mast detail replaces the earlier center stack.</figcaption></figure>
-        <div class="case-prose"><h4>Carrier and center support</h4><p>I moved from a plywood carrier to paired steel tubes, welded hub connections and cable stays. In the November 12 review I simplified the center stack so the mast rests on the lower hub and the thrust bearing sits between the sun flange and the rotating carrier.</p><p>The current wheel candidate exceeds the available gap. The model leaves the mount open for a fit check.</p></div>
-      </div>
-      <div id="wilbur-ring" class="explorer-panel build-panel" data-explorer-panel>
-        <figure class="build-visual"><a href="assets/wilbur-review-ring.webp"><img src="assets/wilbur-review-ring.webp" loading="lazy" width="1600" height="1200" alt="Wide laminated plywood ring with staggered joints"></a><figcaption>Widened plywood ring in the November 12 design review.</figcaption></figure>
-        <div class="case-prose"><h4>Ring gear and drive</h4><p>Two layers of plywood use four identical CNC half-cuts. Rotating one layer 90 degrees staggers the seams. Widening the rolling band kept the interior teeth in place and moved the motor outward in the drive design.</p></div>
-      </div>
-      <div id="wilbur-unit" class="explorer-panel build-panel" data-explorer-panel>
-        <figure class="build-visual"><a href="assets/wilbur-review-unit.webp?v=20261118-handoff"><img src="assets/wilbur-review-unit.webp?v=20261118-handoff" loading="lazy" width="1800" height="1200" alt="Close-up of the planet unit bearing and retainer mounting plates"></a><figcaption>November 12 Unit One mount study, with bearing and retainer detail.</figcaption></figure>
-        <div class="case-prose"><h4>Unit One</h4><p>The team welded the sleeve and flange, cut the gear and fitted the first assembly. That gave us a real reference for the other five. I then revised the CAD to use two welded holder plates and a separate retainer backing disk. The revised bearing stack still needs a physical fit check.</p></div>
-      </div>
-    </section>
-    <div class="case-prose case-summary">
-      <h3>How the design got here</h3>
-      <p>My first OpenSCAD design used a wave cam to move the figures vertically. I dropped that motion and the lower structure, then moved the support overhead so the signs could spin and orbit in view. Small printed assemblies helped us work through motion and fit before working at full scale.</p>
-      <p>Brian’s review pushed us toward a smaller metal center and stays instead of tall gussets. The roller tests and staggered plywood seams changed how we supported and made the ring. Our team fabricated the first planet unit and cut gears. The November 12 review carries the later carrier and bearing changes into CAD. The November 13 build packet sets out the remaining work, including wheel clearance, trial fit and review of the overhead installation.</p>
-    </div>
-    <details class="historical-results">
-      <summary>More angles and center assembly details</summary>
-      <div class="artifact-pair">
-        <figure class="visual"><a href="assets/wilbur-review-alternate.webp"><img src="assets/wilbur-review-alternate.webp" loading="lazy" width="1600" height="1200" alt="Alternate oblique view of the gears and steel carrier"></a><figcaption>Alternate mechanism angle</figcaption></figure>
-        <figure class="visual"><a href="assets/wilbur-review-above.webp"><img src="assets/wilbur-review-above.webp" loading="lazy" width="1600" height="1200" alt="Upper view of the gear train and cable stays"></a><figcaption>Carrier and gear train from above</figcaption></figure>
-        <figure class="visual"><a href="assets/wilbur-review-center.webp?v=20261118-handoff"><img src="assets/wilbur-review-center.webp?v=20261118-handoff" loading="lazy" width="1800" height="1200" alt="Fixed center column with rotating hub and mast"></a><figcaption>Center support assembly</figcaption></figure>
-        <figure class="visual"><a href="assets/wilbur-review-cutaway.webp?v=20261118-handoff"><img src="assets/wilbur-review-cutaway.webp?v=20261118-handoff" loading="lazy" width="1800" height="1200" alt="Cutaway showing the thrust bearing between the fixed sun flange and lower carrier hub"></a><figcaption>Close-up of the modeled center load path</figcaption></figure>
-      </div>
-    </details>
-    <p class="case-foot">The November 12 mechanism clips show the carrier and gear geometry. Wheel mounts and lower supports are pending fit review. The hero shows modeled gear motion from the earlier November 2 design.</p>
+<section id="looking" class="looking">
+  <h2>What I want to do next</h2>
+  <div class="cols">
+    <div><h3>Operations and business systems</h3><p>Map how a process really runs, fix the data and tools around it, and make the change stick with the people doing the work.</p></div>
+    <div><h3>Implementation and solutions engineering</h3><p>Sit between a customer or a team and a product, learn their workflow, configure and build what closes the gap.</p></div>
+    <div><h3>Manufacturing and mechanical</h3><p>Continuous improvement, digital manufacturing, process documentation and CAD design that can be done remotely.</p></div>
   </div>
-</section>
-
-<section class="chapter midas" id="midas" aria-labelledby="midas-title">
-  <div class="frame">
-    <div class="chapter-head">
-      <h2 id="midas-title">Midas Futures</h2>
-      <div class="case-prose">
-        <p class="deck">I’m building Midas to answer a question a profitable backtest cannot settle: can a futures strategy still make sense after trading costs, evaluation fees and the rules of a funded account? What began as an equities scheduler has become a Python research platform for comparing strategies, challenging assumptions and modeling the account around the trades.</p>
-        <p>Over the past year, I’ve worked on making each experiment repeatable. I can swap in a strategy or a data source, rerun it under the same rules, and see what changed. Across two futures markets, that workflow produced 6,008 results with trading costs included, one for each variant and session tested.</p>
-      </div>
-    </div>
-    <section class="pipeline-map" id="midas-pipeline" aria-labelledby="midas-pipeline-title">
-      <div class="pipeline-intro">
-        <h3 id="midas-pipeline-title">How a strategy moves through Midas</h3>
-        <p>I built the pipeline so I could add new ideas and market data without rebuilding the machinery around every experiment. Each stage keeps the evidence behind its decision, so I can trace what ran and why it stopped or moved forward.</p>
-      </div>
-      <ol class="research-steps">
-        <li><h4>Define the experiment</h4><p>I register the strategy, parameter variants, controls and costs. The request identifies the exact code, experiment definition and historical data. Sessions with missing coverage are recorded separately.</p></li>
-        <li><h4>Run and save the comparisons</h4><p>The cloud queue runs the registered campaign in batches. Each batch saves its results, and the worker checks that every expected case is accounted for. A duplicate request reuses the recorded status.</p></li>
-        <li><h4>Decide what deserves another test</h4><p>For a chronological screen, earlier sessions choose the candidate for the next block. Component comparisons and Monte Carlo studies can test narrower questions about what drove a result and how easily it could occur by chance.</p></li>
-        <li><h4>Model the account around the trades</h4><p>Candidates can enter a separately declared account study. The simulator can apply evaluation fees, loss limits, resets and payouts, and compare multiple strategies sharing one account’s risk limits.</p></li>
-        <li><h4>Review a demo handoff</h4><p>Practice handles a separately authorized demo run, with its own order records and reconciliation. New data sources, longer observation windows and better strategy ideas give the same pipeline more to test.</p></li>
-      </ol>
-    </section>
-    <section class="midas-restart" id="midas-cloud-campaign" aria-labelledby="midas-cloud-title">
-      <div class="case-prose">
-        <h3 id="midas-cloud-title">One campaign, from idea to decision</h3>
-        <p>I tested whether a premarket move in Micro E-mini S&amp;P 500 futures would reverse after the open. The campaign compared reversal, continuation, always-long and cash controls at two cost settings across 141 eligible historical sessions. The worker recorded all 1,128 priced cases.</p>
-      </div>
-      <div class="case-prose">
-        <p>A fixed reversal strategy showed <strong>+$163.98 after base costs</strong> and <strong>−$746.02 under higher costs</strong> across 91 later sessions. The prior-only screen selected no strategy in five blocks. The run finished at that decision, before account simulation.</p>
-        <p>Historical simulation · November 18, 2026 · Midas main <code>97fb4e40</code></p>
-      </div>
-    </section>
-    <p class="midas-reuse">I reused the same worker and request format for a Micro E-mini Russell 2000 experiment with different strategy rules and data. It completed <strong>4,880 priced comparisons</strong> across 488 eligible sessions. None of its ten evaluation blocks selected a candidate. This is the part I want to keep building on: finding stronger ideas and data, then comparing them under the same checks.</p>
-    <section class="midas-results" id="midas-results" aria-labelledby="midas-results-title">
-      <div class="pipeline-intro"><h3 id="midas-results-title">Four separate research studies</h3><p>Each study uses its own market, time window and assumptions. Together they show what changes when I test drawdown limits, higher costs, alternate components and shared account rules.</p></div>
-      <div class="result-studies">
-<article class="result-study" id="midas-result-backtest"><h4>Historical strategy backtests</h4><p class="study-question">Would a session loss rule preserve a trend strategy’s gains while limiting drawdown?</p><p class="study-scope">Six gold-futures risk-rule variants · One contract · 334 sessions each, March 2025–June 2026</p><table class="evidence-table"><caption>Highest-net variant, with its risk result</caption><thead><tr><th scope="col">Saved measure</th><th scope="col">Modeled result</th></tr></thead><tbody><tr><th scope="row">Net after fees and slippage</th><td>+$24,386.72</td></tr><tr><th scope="row">Maximum minute drawdown</th><td>$6,631.20</td></tr><tr><th scope="row">Declared drawdown limit</th><td>$2,000</td></tr></tbody></table><p>All six variants were net positive under the declared costs. None met the drawdown limit. The complete comparison keeps the positive returns alongside the failed risk checks.</p><details><summary>Compare all six variants and costs</summary><table class="evidence-table"><caption>Same familiar historical sessions and cost model</caption><thead><tr><th scope="col">Variant</th><th scope="col">Net P&amp;L</th><th scope="col">Minute drawdown</th></tr></thead><tbody><tr><th scope="row">Gold variant 1</th><td>$19,762.72</td><td>$8,682.28</td></tr><tr><th scope="row">Gold variant 2</th><td>$24,386.72</td><td>$6,631.20</td></tr><tr><th scope="row">Gold variant 3</th><td>$22,411.72</td><td>$10,648.28</td></tr><tr><th scope="row">Gold variant 4</th><td>$17,943.72</td><td>$6,574.04</td></tr><tr><th scope="row">Gold variant 5</th><td>$21,794.72</td><td>$5,708.88</td></tr><tr><th scope="row">Gold variant 6</th><td>$21,965.72</td><td>$6,797.48</td></tr></tbody></table><p>For the highest-net variant: $26,364 gross − $641.28 fees − $1,336 slippage = $24,386.72 net. Each round trip models $1.92 in fees and two adverse ticks per side at $1 per tick. This is familiar historical data, not held-out performance or an account payout.</p></details><p class="result-source">Committed on main · <code>8152895f</code></p></article>
-<article class="result-study" id="midas-result-batch"><h4>192-variant batch campaign</h4><p class="study-question">Do any gold or crude-oil variants survive higher execution costs and prior-only selection?</p><p class="study-scope">Gold and crude-oil futures · Four product/session groups · Eight completed shards</p><table class="evidence-table"><caption>384 priced comparisons across 192 variants</caption><thead><tr><th scope="col">Full-window test</th><th scope="col">Positive variants</th></tr></thead><tbody><tr><th scope="row">Base cost: $5.22 per trade</th><td>19 / 192</td></tr><tr><th scope="row">Stress cost: $13.22 per trade</th><td>0 / 192</td></tr><tr><th scope="row">Account-research candidates</th><td>0</td></tr></tbody></table><p>The full-window positives did not survive higher execution costs. The saved walk-forward selection used earlier sessions to choose a variant, then evaluated the following window; it advanced no account candidate.</p><details><summary>How the batch was compared</summary><p>I kept the declared variant inventory, shard outputs and prior-only selection together. Selection used 60 earlier sessions and 30 validation sessions. The four groups had different usable history; one had too little for a fold. Missing source coverage was retained rather than silently treated as a completed test. These are familiar development windows, not independent or untouched trials.</p></details><p class="result-source">Completed results retained on research branch · <code>22502810</code></p></article>
-<article class="result-study" id="midas-result-component"><h4>Signal-component ablation</h4><p class="study-question">Does a second component improve account outcomes compared with the same unit-sized baseline?</p><p class="study-scope">72 new account paths + 144 retained controls · Primary comparison: 180 sessions, stress costs, eight same-start pairs per source</p><table class="evidence-table"><caption>Unit-sized baseline → same baseline plus one component</caption><thead><tr><th scope="col">Source</th><th scope="col">Median paired cash change</th><th scope="col">Funded failures</th></tr></thead><tbody><tr><th scope="row">Open-sign</th><td>+$490.72</td><td>3 → 1</td></tr><tr><th scope="row">Midpoint</th><td>+$485.03</td><td>0 → 1</td></tr></tbody></table><p>Adding the component improved modeled cash in both sources. Open-sign met the primary gate; midpoint added a funded failure. The combined decision stayed in research.</p><details><summary>Read the paired comparison</summary><p>Each baseline is paired with the added-component path at the same start, horizon and cost. The cash figures are medians of those paired changes, not differences between group medians. “Funded failures” counts episodes, so one path can contribute more than one. Payout-bearing paths changed from 3 to 5 for open-sign and 4 to 5 for midpoint. Shorter or lower-cost windows could not rescue the declared primary decision. Source windows overlap.</p></details><p class="result-source">Completed results and incremental comparison retained on research branches · <code>22502810</code></p></article>
-<article class="result-study" id="midas-result-account"><h4>Shared-risk account simulation</h4><p class="study-question">How much modeled owner cash remains after account rules and costs?</p><p class="study-scope">Three historical source books × four strategy mixes × two cost arms · 365 observed sessions, June 2024–December 2025</p><table class="evidence-table"><caption>Modeled owner cash after included account and shared costs</caption><thead><tr><th scope="col">Measure</th><th scope="col">Base</th><th scope="col">Stress</th></tr></thead><tbody><tr><th scope="row">Positive-cash paths</th><td>9 / 12</td><td>9 / 12</td></tr><tr><th scope="row">Median owner cash</th><td>+$4,484.18</td><td>+$2,751.37</td></tr><tr><th scope="row">Payout-bearing paths</th><td>10 / 12</td><td>10 / 12</td></tr><tr><th scope="row">Paths with a lifecycle failure</th><td>6 / 12</td><td>6 / 12</td></tr></tbody></table><p>This follows strategy mixes through shared risk, evaluation and funded stages, fees, failures and modeled payout settlements. Positive modeled cash and account failures both occurred; nine paths in each arm were still active when the window ended.</p><details><summary>What owner cash includes</summary><p>The saved model includes evaluation, activation and allocated shared costs, along with trading execution costs. It starts from a modeled $50,000 account with a $1,000 payout-headroom reserve. Cash outcomes range from −$1,143 to $7,906 at base costs and −$1,143 to $7,006 at stress costs. These are overlapping historical paths, not 24 independent trials. Settlements are simulated, active paths are unfinished at cutoff, and actual invoices, taxes, research and other overhead are excluded.</p></details><p class="result-source">Completed Cloud results retained on research branch · <code>077b2892</code></p></article>
-      </div><p class="explorer-foot">These studies use familiar, search-exposed historical data. Strategy P&amp;L, modeled owner cash, Practice/demo execution and money actually received are different measures. The figures above are simulations, not live returns. <a href="assets/midas-results.json">Inspect the saved result summaries, scopes and source commits →</a></p>
-    </section>
-    <section class="midas-restart" id="midas-restart" aria-labelledby="midas-restart-title">
-      <div class="case-prose"><h3 id="midas-restart-title">Recovering an interrupted experiment</h3><p>A cloud study stopped with six of 72 results saved. I built the recovery checks to preserve those six and run only the missing 66, then compare the completed study with 288 earlier results without changing them.</p><p>This view follows the retained November 11 run history. The controls show the recorded before and after states.</p></div>
-        <figure class="recovery-diagram" data-recovery>
-          <div class="recovery-actions" hidden><button type="button" data-recovery-state="before" aria-pressed="true">At interruption</button><button type="button" data-recovery-state="after" aria-pressed="false">After recovery</button></div>
-          <div class="recovery-label"><strong>72 requested cases</strong><span data-recovery-label>6 completed · 66 remaining</span></div>
-          <div class="recovery-track" aria-hidden="true"><span class="kept-work"></span><span class="recovered-work"></span></div>
-          <p class="recovery-interpretation" data-recovery-description aria-live="polite">The first six results are preserved. The remaining 66 cases still need to run.</p>
-          <figcaption>After recovery: 72 completed targets + 288 unchanged prior comparison rows = 360 compared. A recorded failed attempt remains in the history.</figcaption>
-        </figure>
-    </section>
-    <div class="midas-decisions">
-      <div class="case-prose"><h3>Keeping two execution paths consistent</h3><p>Replay and forward evaluation once disagreed on when a bar was complete and which price an exit could use. I put those decisions into a shared state machine. One retained historical strategy comparison matched <strong>228 session decisions and 225 modeled trade lifecycles</strong> against a frozen reference.</p></div>
-      <div class="case-prose"><h3>Retrying without duplicating work</h3><p>An interrupted handoff can leave a job request saved but its final receipt missing. My retry tests check for an existing claim before adding a request. When a worker has claimed a job and the queue cannot verify its completion, the queue holds later work for review.</p></div>
-    </div>
-    <details class="historical-results earlier-account"><summary>Earlier checkpointed account experiment</summary>
-    <section class="project-explorer midas-explorer" id="midas-explore" data-explorer aria-labelledby="midas-explore-title">
-      <div class="explorer-intro">
-        <div><p class="explorer-note">Historical account simulation · November 10, 2026</p><h3 id="midas-explore-title">Account experiment</h3></div>
-        <p>The first three views follow a completed cloud experiment testing one signal against earlier configurations. The final view shows recovery of a separate, later experiment.</p>
-      </div>
-      <div class="explorer-controls" role="group" aria-label="Explore the Midas run" hidden>
-        <button type="button" aria-controls="midas-run" aria-pressed="true">Run history</button>
-        <button type="button" aria-controls="midas-120" aria-pressed="false">120 sessions</button>
-        <button type="button" aria-controls="midas-180" aria-pressed="false">180 sessions</button>
-        <button type="button" aria-controls="midas-recovery" aria-pressed="false">Later recovery</button>
-      </div>
-      <div id="midas-run" class="explorer-panel" data-explorer-panel>
-        <ol class="run-history">
-          <li><strong>52 requested</strong><span>16 lacked a complete historical window.</span></li>
-          <li><strong>18 of 36 saved</strong><span>Stopped at the planned checkpoint.</span></li>
-          <li><strong>36 completed</strong><span>Resumed automatically from that checkpoint.</span></li>
-          <li><strong>252 compared</strong><span>Added 36 new results and kept 216 earlier rows intact.</span></li>
-        </ol>
-        <p class="explorer-result"><strong>Decision: keep it in research.</strong> All 36 cases were still in evaluation at cutoff. None had passed evaluation or recorded a modeled payout.</p>
-      </div>
-      <div id="midas-120" class="explorer-panel cohort" data-explorer-panel>
-        <div><h4>120-session windows</h4><p>Each cost setting contains 10 cases. The observed median after modeled costs was the same under both settings.</p></div>
-        <table class="evidence-table">
-          <caption>Modeled cash at the observation cutoff</caption>
-          <thead><tr><th scope="col">Cost setting</th><th scope="col">Cases</th><th scope="col">Median cash</th></tr></thead>
-          <tbody><tr><th scope="row">Baseline</th><td>10</td><td>−$546</td></tr><tr><th scope="row">Higher costs</th><td>10</td><td>−$546</td></tr></tbody>
-        </table>
-      </div>
-      <div id="midas-180" class="explorer-panel cohort" data-explorer-panel>
-        <div><h4>180-session windows</h4><p>Each cost setting contains eight cases. The higher-cost comparison was the one specified in advance for the decision. It failed the cash and payout gates.</p></div>
-        <table class="evidence-table">
-          <caption>Modeled cash at the observation cutoff</caption>
-          <thead><tr><th scope="col">Cost setting</th><th scope="col">Cases</th><th scope="col">Median cash</th></tr></thead>
-          <tbody><tr><th scope="row">Baseline</th><td>8</td><td>−$780</td></tr><tr><th scope="row">Higher costs</th><td>8</td><td>−$780</td></tr></tbody>
-        </table>
-      </div>
-      <div id="midas-recovery" class="explorer-panel" data-explorer-panel>
-        <h4>Recovering a later cloud experiment · November 11</h4>
-        <p>A separate 72-case strategy comparison stopped after an infrastructure failure. I built recovery checks that kept completed results, ran only the missing cases and refused to mix them with a different experiment.</p>
-<p><a href="#midas-restart">See how I recovered this experiment ↑</a></p>
-        <p class="explorer-result"><strong>Better cash alone was not enough.</strong> The added signal improved median modeled cash in both primary comparisons, but funded failure episodes rose from one to two in each. Both comparisons failed the acceptance rules set before the run and stayed in research.</p>
-        <details class="historical-results"><summary>Results and experiment limits</summary><p>Of the 72 added cases, 40 had negative modeled net cash and 41 had at least one modeled payout; those groups overlap. All 72 were still censored for survival at the observation cutoff, so their eventual survival was unknown. The historical windows overlap and use familiar data. These are simulations, not received cash or live returns.</p><p>This newer experiment and its recovery code are retained branch work, separate from the November 10 experiment above and the default branch. The failed attempt remains part of the run history.</p><p><a href="assets/midas-recovery.json">Inspect the recorded aggregate results ↗</a></p></details>
-      </div>
-      <p class="explorer-foot">The windows can overlap. The case counts describe their named experiments, and the cash figures are simulated.</p>
-    </section>
-    </details>
-
-    <details class="historical-results">
-      <summary>Historical backtest and account dashboard</summary>
-      <figure class="visual artifact-view">
-        <a href="assets/midas-research.jpg"><img src="assets/midas-research.jpg" width="1280" height="586" loading="lazy" alt="Midas Research dashboard showing evaluation fees, a modeled payout and a negative balance after fees."></a>
-        <figcaption>Earlier account-simulation dashboard. A modeled payout did not offset the account’s fees: it finished $1,286.85 down.</figcaption>
-      </figure>
-    <figure class="backtest">
-      <div>
-        <h3>Historical backtest</h3>
-        <p class="test-result">+$7,586</p>
-        <p>Modeled net P&amp;L across 365 signals and 374 dates, June 2024–December 2025. The comparison used one micro Nasdaq futures contract, a fixed 58-minute hold and $7.24 in modeled round-trip costs. The strategy’s modeled max drawdown was $2,089.</p>
-      </div>
-      <table>
-        <thead><tr><th scope="col">Same dates and cost model</th><th scope="col">Net P&amp;L</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Strategy direction</th><td>+$7,586</td></tr>
-          <tr><th scope="row">Always long</th><td>−$2,311</td></tr>
-          <tr><th scope="row">Always short</th><td>−$2,974</td></tr>
-        </tbody>
-      </table>
-      <div class="history-chart">
-        <p><strong>Cumulative modeled net P&amp;L by month</strong></p>
-        <ul aria-label="Chart legend"><li>Strategy direction</li><li>Always long</li><li>Always short</li></ul>
-        <img src="assets/midas-monthly.svg" width="820" height="320" loading="lazy" alt="Month-end cumulative results from June 2024 to December 2025. The strategy finishes up $7,586, and both comparison runs finish down.">
-      </div>
-      <figcaption>This is a locally retained historical benchmark on familiar data, separate from the committed studies above. In another strategy study, 200,000 selection-aware simulations found that an apparent gain was consistent with chance under the tested assumptions.</figcaption>
-    </figure>
-    </details>
-  </div>
-</section>
-
-<section class="chapter production" id="production" aria-labelledby="production-title">
-  <div class="frame">
-    <div class="chapter-head">
-      <h2 id="production-title">Scanned Leverage and Optimized Production</h2>
-      <div class="case-prose">
-        <p class="deck">I’m building a system for deciding which game ideas are worth prototyping, starting with Roblox. I built tools to organize market evidence and break down gameplay I’ve annotated. I use those observations to make design decisions, then build original prototypes from reusable game rules, interfaces and world layouts.</p>
-
-      </div>
-    </div>
-    <section class="comparison-study" id="signal-break" aria-labelledby="signal-break-title">
-      <div class="study-heading"><h3 id="signal-break-title">Two arenas from the same game logic</h3><p>Signal Break · Original two-player prototype. Both arena builds reproduced byte-for-byte from their configurations.</p></div>
-      <div class="image-comparison" data-comparison>
-        <div class="comparison-stage">
-          <img id="signal-break-build-a" src="assets/signal-break-a.webp" width="1100" height="710" loading="lazy" alt="Signal Break Build A: two storage obstacles and the original pickup and exit positions.">
-          <div class="comparison-overlay"><img id="signal-break-build-b" src="assets/signal-break-b.webp" width="1100" height="710" loading="lazy" alt="Signal Break Build B: moved pickup, warden start and exit, with three storage obstacles."></div>
-          <div class="comparison-divider" aria-hidden="true"><span>↔</span></div>
-        </div>
-        <div class="comparison-control" hidden><span>Build A</span><label for="arena-compare">Slide to reveal Build B over Build A</label><input id="arena-compare" type="range" min="0" max="100" value="50"><span>Build B</span></div>
-      </div>
-      <p class="study-caption">Rendered from the exported Roblox place geometry, not a gameplay capture. The configurations move cover, pickups, the warden start and an exit; server, client and game-state logic stay shared.</p>
-      <div class="case-prose"><p>Signal Break is one original prototype from that production work. I generated both arenas from saved configurations and reproduced the same output files. The layouts can change while the game rules stay shared; configuration checks reject invalid settings and blocked declared routes before a place is built.</p></div>
-      <details class="round-details" id="signal-break-round"><summary>Follow a tested round</summary>
-        <h4>Tested in both configurations</h4>
-        <ol class="run-history">
-          <li><strong>Pick up</strong><span>At three seconds the runner recovers the jammer. Trying to use it back at the start is refused.</span></li>
-          <li><strong>Open the gate</strong><span>At four seconds the runner uses the jammer at the gate. The shortcut opens for five seconds, and the warden can see the runner’s position.</span></li>
-          <li><strong>Take the exit</strong><span>At six seconds the runner reaches the open exit and wins. A separate test tries the shortcut after it closes and gets refused.</span></li>
-          <li><strong>Swap roles</strong><span>When both players ready up again, the other player becomes the runner.</span></li>
-        </ol>
-        <p class="explorer-foot">The automated test exercises the game rules with declared positions and times. Multiplayer playtesting is a separate step.</p>
-      </details>
-    </section>
-    <section class="round-reset-study" aria-labelledby="round-reset-title">
-      <div class="study-heading"><h3 id="round-reset-title">A player leaves mid-round</h3><p>Signal Break · Pure-state test example</p></div>
-      <p>I give each round a version number so a delayed action from an abandoned round cannot change the next one. The state tests cover clearing a round with the gate open, refusing old actions and starting again with a new pair.</p>
-      <ol class="round-reset-trace"><li><strong>Gate open</strong><span>The runner has used the jammer. The shortcut and location reveal are active.</span></li><li><strong>Player leaves</strong><span>Clear the carrier, gate and reveal. Advance the round version; award no winner.</span></li><li><strong>Old action arrives</strong><span>Its round version no longer matches. Refuse the action before it changes state.</span></li><li><strong>New pair starts</strong><span>Fresh readiness and round state. No round-state carry-over from the abandoned game.</span></li></ol>
-      <p class="explorer-foot">This explains assertions in the game’s state tests, not a recorded network session. Multiplayer playtesting remains separate.</p>
-    </section>
-    <section class="gameplay-study" id="gameplay-research" aria-labelledby="gameplay-research-title">
-      <div class="pipeline-intro"><h3 id="gameplay-research-title">Gameplay research</h3><p>I built a Python tool that turns manually annotated observations into object-state transitions and counter comparisons. Here, five observations follow the same egg through a public recording. Missing readings stay unknown.</p></div>
-      <div class="gameplay-records"><div><h4>Five observations, one object</h4><p class="trace-caption">Open a row to inspect the recorded values. Times refer to the edited recording.</p><ol class="observation-list"><li><details><summary><time>1:34.53</time><strong>Egg counting down</strong></summary><p>No numeric readings recorded in this observation.</p></details></li><li><details><summary><time>1:37.21</time><strong>Egg ready to hatch</strong></summary><p>Cash: 0 · Speed: 10</p></details></li><li><details><summary><time>1:41.35</time><strong>Creature revealed</strong></summary><p>No numeric readings recorded in this observation.</p></details></li><li><details><summary><time>1:45.51</time><strong>Collection reward available</strong></summary><p>Cash: 0 · Collection index: 1 · Speed: 10</p></details></li><li><details><summary><time>1:49.69</time><strong>On-screen counters changed</strong></summary><p>Cash: 100 · Speed: 430</p></details></li></ol></div>
-      <div class="observation-result"><h4>What the tool can calculate</h4><table class="evidence-table"><caption>Earliest and latest recorded reading for each counter</caption><thead><tr><th scope="col">Counter</th><th scope="col">Readings</th><th scope="col">Change</th></tr></thead><tbody><tr><th scope="row">In-game cash</th><td>0 → 100</td><td>+100</td></tr><tr><th scope="row">Speed</th><td>10 → 430</td><td>+420</td></tr><tr><th scope="row">Collection index</th><td>Only one: 1</td><td>Unknown</td></tr></tbody></table><p class="explorer-result">One index reading cannot establish a change. The tool also refuses to combine counter readings from different players.</p><p>The labels come from manual annotation. Python orders them, links four transitions to their source frames and computes the differences. The changed counters alone do not establish which action caused them.</p></div></div>
-      <p class="explorer-foot">Retained October 13 observations from <a href="https://www.youtube.com/watch?v=MhOBiFHAARY">Bloxtian PH’s public recording</a>; deterministic output recomputed from the actual source. Recording time is not gameplay duration. Frame bytes were not reverified in this reproduction; no recording images are republished. <a href="assets/production-observations.json">Inspect the observations and output →</a></p>
-      <details class="production-composer"><summary>How the production tools reuse more than geometry</summary><p>The composer can combine gameplay families with shared entry, return and settings interfaces. It checks component identities, keeps source and license records, and prevents menu inputs from reaching gameplay. Signal Break’s two original arenas above are a separate, reproduced production example.</p></details>
-    </section>
-    <div id="slop-explore" aria-hidden="true"></div>
-
-    <div class="case-prose case-summary">
-      <h3>Deciding when an idea is ready to build</h3>
-      <p>For a separate collector-game idea, I required the same egg to persist through pickup, placement and reveal, and a companion to change the next trip. Reusable carrying and pursuit code did not establish those behaviors. I held the build at storyboard review until the missing rules could be demonstrated.</p>
-    </div>
-  </div>
-</section>
-
-<section class="chapter operalith" id="operalith" aria-labelledby="operalith-title">
-  <div class="frame">
-    <div class="chapter-head">
-      <h2 id="operalith-title">Operalith</h2>
-      <p class="deck">I want people to be able to set up one workspace around the way they already work. In the version I built, a customer enquiry can become a project with its original request, tasks and supplies still connected. My goal is to give people the same freedom to add tools as their work changes.</p>
-    </div>
-    <div class="case-grid">
-      <figure class="visual product-view"><a href="https://www.operalith.com/"><img src="assets/operalith-home.jpg" width="1440" height="900" loading="lazy" alt="Operalith’s public homepage with its personal workspace, appearance choices and connected tools."></a><figcaption>Operalith.com</figcaption></figure>
-      <div class="case-prose">
-        <p>I want someone to start with the tools they need and add more as their work changes. The same record links could support more tools without losing the history of a job. The current workspace offers Planner, Projects, Inventory, Equipment Loans and Customers &amp; Enquiries. People can add compatible features and change the workspace’s appearance while keeping their existing records.</p>
-        <p>I built the shared records and connections that make that idea concrete. An enquiry can become a project without losing its customer, site or original request; tasks and supplies can then point back to the same job. Conversion and undo check both sides so an edit in one tool cannot quietly break the work in another.</p>
-        <p>Operalith is an independent product I’m developing into a business. I’m still testing which recurring jobs to build it around. The public example saves in the browser; a separate invited solo account beta supports server-saved fictional work.</p>
-        <a class="case-link" href="https://www.operalith.com/#try">Open the public workspace →</a>
-      </div>
-    </div>
-    <section class="operalith-example" id="operalith-explore" aria-labelledby="operalith-example-title" data-operalith-example>
-      <div class="op-example-heading">
-        <div><p class="chapter-label">Fictional records · Current local build</p><h3 id="operalith-example-title">Example workspace</h3></div>
-        <p>I ran this example through Operalith’s record engine. Review the linked work, receive three pads, then undo the stock change. The walkthrough replays the saved results.</p>
-      </div>
-      <div class="op-workspace">
-        <div class="op-workspace-top"><span>Northline Workshop</span><span>Display stand repair</span></div>
-        <div class="op-linked-records">
-          <section class="op-record"><p class="op-tool">Customers &amp; Enquiries</p><h4>Repair the display stand</h4><dl><div><dt>Customer</dt><dd>Northline Workshop</dd></div><div><dt>Site</dt><dd>Studio display area</dd></div><div><dt>Status</dt><dd>Converted</dd></div></dl><details><summary>View the conversion</summary><p>I marked the enquiry Ready, then created its linked project. Operalith stored reciprocal references to the original enquiry and project. I then linked a preparation task and the supplies to that project.</p><p>The follow-up “Prepare the stand repair” and its November 12 date stayed on the enquiry.</p></details></section>
-          <section class="op-record"><p class="op-tool">Projects</p><h4>Display stand repair</h4><dl><div><dt>Stage</dt><dd>To do</dd></div><div><dt>Source enquiry</dt><dd>Repair the display stand</dd></div><div><dt>Linked records</dt><dd>1 task · 2 supplies</dd></div></dl><p class="op-record-note">The same project remains linked throughout the stock change and undo.</p></section>
-          <section class="op-record"><p class="op-tool">Planner</p><h4>Count supplies before repair</h4><dl><div><dt>Status</dt><dd>To do</dd></div><div><dt>Due</dt><dd>November 12, 2026</dd></div></dl><ul class="op-checklist" aria-label="Checklist, both steps incomplete"><li>Count protective pads</li><li>Inspect the stand fixings</li></ul><p class="op-record-note">Linked to Display stand repair.</p></section>
-        </div>
-        <section class="op-stock" aria-labelledby="op-stock-title">
-          <div class="op-stock-heading"><div><p class="op-tool">Inventory</p><h4 id="op-stock-title">Supplies for this project</h4></div><div class="op-stock-actions"><button type="button" data-op-receive disabled>Record 3 pads received</button><button type="button" data-op-undo disabled>Undo stock change</button></div></div>
-          <div data-op-output aria-live="polite" aria-atomic="true">
-            <table class="op-stock-table"><thead><tr><th scope="col">Supply</th><th scope="col">Recorded</th><th scope="col">Threshold</th><th scope="col">Check</th></tr></thead><tbody><tr><th scope="row">Protective pads</th><td>2 pieces</td><td>4</td><td>2 pieces below threshold</td></tr><tr><th scope="row">Mounting brackets</th><td>8 pieces</td><td>4</td><td>Above threshold</td></tr></tbody></table>
-            <p class="op-state">1 linked supply needs a stock check.</p>
-          </div>
-          <p class="op-stock-note">The threshold is a manually chosen check level. The example records a receipt with a reason and lets you reverse that change.</p>
-        </section>
-        <div class="op-equipment"><p><strong>Equipment Loans</strong> also has a cordless drill checked out to the fictional operator, due November 12. It keeps its own custody log in the workspace.</p></div>
-      </div>
-      <p class="op-source-link"><a href="assets/operalith-example.json">View the example records ↗</a></p>
-    </section>
-    <div class="case-grid operalith-build">
-      <figure class="visual product-view"><a href="assets/operalith-connected.jpg"><img src="assets/operalith-connected.jpg" width="1440" height="1050" loading="lazy" alt="Actual Operalith public demo showing Repair kits at four kits, with links to the original workshop project and task below."></a><figcaption>The public demo with an updated supply count and links to its original project and task.</figcaption></figure>
-      <div class="case-prose">
-        <h3>Tool setup and saved work</h3>
-        <p>I built the React/Next.js interface around explicit tool definitions, feature compatibility and a shared record model. Adding project links requires a Projects tool. Adding a checklist keeps the existing task and extends it with the new fields. The same state and validation functions support individual tools, connected views and the account version.</p>
-        <p>I built stock adjustments with recorded reasons and targeted undo. For account saves, PostgreSQL checks ownership and the edited version, then stores a receipt for the request. An older edit cannot overwrite newer work, and a repeated request can return its earlier result.</p>
-      </div>
-    </div>
-    <section class="case-prose case-summary" id="operalith-code" aria-labelledby="operalith-code-title">
-      <h3 id="operalith-code-title">Retrying a save</h3>
-      <p>A save can succeed even if its response never reaches the browser. I built the retry to return the original result, and made a new edit based on an old version fail. The published example runs the method I wrote with fictional data. All seven tests passed, including exact retries, changed requests and stale edits.</p>
-      <p><a href="https://github.com/formsby-systems/engineering-portfolio/tree/main/examples/operalith-retries">Read the code and run the tests →</a></p>
-      <p class="explorer-foot">Includes source, test inputs, expected results and reproduction instructions. The harness uses in-memory adapters; it does not test PostgreSQL transactions or concurrent requests.</p>
-    </section>
-  </div>
-</section>
-
-<section class="chapter formsby" id="formsby" aria-labelledby="formsby-title">
-  <div class="frame">
-    <div class="chapter-head">
-      <h2 id="formsby-title">Formsby</h2>
-      <div class="case-prose"><p class="deck">I started sketching out Formsby during breaks and lunches at Cardinal. I wanted to describe a need once and get a short list I could check for myself. Housing was the first place I built it. The prototype takes a location, budget and practical needs and turns them into a private shortlist with links to the sources.</p><p>I fixed the results page to show the evaluations from the user’s latest run after I found that it could mix in earlier searches. I also built the processor to keep useful matches if a source fails. I’d like to bring the same approach to services and local resources, where the sources and rules would be different.</p></div>
-    </div>
-    <section class="project-explorer formsby-explorer" id="formsby-explore" data-explorer aria-labelledby="formsby-explore-title">
-      <div class="explorer-intro">
-        <div><p class="explorer-note">Housing prototype · Recorded test results</p><h3 id="formsby-explore-title">Inside a search run</h3></div>
-        <p>A useful search should survive a source failing without pretending the results are complete. I ran the actual processor against fictional source responses to show how it keeps useful candidates, removes duplicates and records what went wrong.</p>
-      </div>
-      <div class="explorer-controls" role="group" aria-label="Explore Formsby evidence" hidden>
-        <button type="button" aria-controls="formsby-failure" aria-pressed="true">Sources &amp; results</button>
-        <button type="button" aria-controls="formsby-intake" aria-pressed="false">Ranking details</button>
-        <button type="button" aria-controls="formsby-scope" aria-pressed="false">Built &amp; planned</button>
-      </div>
-      <div id="formsby-failure" class="explorer-panel" data-explorer-panel>
-        <div class="search-run-heading"><div><h4>One request, three source adapters</h4><p>Compare a duplicated URL, a source timeout, an empty search and an aborted run. The saved results below follow the selected case.</p></div><label for="formsby-scenario">Explore a recorded case <select id="formsby-scenario" disabled><option value="partial">One source fails</option><option value="ready">All sources respond</option><option value="empty_ready">Empty, no source errors</option><option value="empty_partial">Empty, one source error</option><option value="failed">Interpretation aborts</option></select></label></div>
-        <div id="formsby-run-output" class="search-run-trace" aria-live="polite" aria-atomic="true">
-          <div class="search-sources"><h4>Source responses</h4><ol class="source-lanes"><li><strong>Source A</strong><span>home-a<br>home-b</span></li><li><strong>Source B</strong><span>home-a <small>Same URL as A</small></span></li><li class="source-error"><strong>Source C</strong><span>Timeout <small>Failure retained</small></span></li></ol></div>
-          <div class="search-saved"><h4>Saved run: <strong>PARTIAL</strong></h4><p class="search-count">3 candidates → <strong>2 unique URLs</strong></p><table class="evidence-table"><caption>Evaluations attached to this run</caption><thead><tr><th scope="col">Candidate</th><th scope="col">Disposition</th></tr></thead><tbody><tr><th scope="row">home-a<small>Kept from Source A</small></th><td>NEEDS_REVIEW</td></tr><tr><th scope="row">home-b<small>Kept from Source A</small></th><td>NEEDS_REVIEW</td></tr></tbody></table><p class="explorer-result">Both matches survive. The missing source is visible, and neither match is presented as fully accepted.</p></div>
-        </div>
-        <p class="explorer-foot">These controls switch between five recorded executions of the unchanged March processor, not live searches. Sources, database and evaluations were substituted with synthetic adapters; scoring and availability are not tested here. <a href="assets/formsby-processor-example.json">Inspect the recorded inputs and outputs →</a></p>
-        <details class="historical-results"><summary>How does a retry stay separate from an older search?</summary><p>The processor creates a new run and attaches each match evaluation to that run. The signed-in detail endpoint reads the newest run and queries only its evaluations; it also filters the request by the signed-in owner. Another user’s request returns 404. I checked these route filters in the source; they are not exercised by the processor example above.</p><p>Listing rows can be updated across runs. The isolated records are the match evaluations, not immutable copies of every listing. New listings default to CURRENT before any independent availability check.</p></details>
-      </div>
-      <div id="formsby-intake" class="explorer-panel request-results" data-explorer-panel><div class="request-brief">
-        <h4>“A one-bedroom in Bethlehem, under $1,500. Cats allowed.”</h4>
-        <ol class="run-history">
-          <li><strong>Location</strong><span>Bethlehem</span></li>
-          <li><strong>Budget</strong><span>$1,500 maximum</span></li>
-          <li><strong>Bedrooms</strong><span>1</span></li>
-          <li><strong>Must-have</strong><span>“cats allowed”</span></li>
-        </ol>
-        <p class="explorer-result">This example starts with the request already in structured form and runs the March build’s fallback scoring functions.</p>
-      </div><div class="request-shortlist" id="formsby-candidates">
-        <h4>How the fallback scored these candidates</h4>
-        <table class="evidence-table">
-          <caption>Invented candidates · actual deterministic fallback output</caption>
-          <thead><tr><th scope="col">Candidate evidence</th><th scope="col">Score</th><th scope="col">Matcher’s explanation</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">1 bedroom apartment<br>Bethlehem · $1,450<br>“Cats allowed.”</th><td>78 / 100</td><td>Location aligned; bed count may align; mentions cats allowed.</td></tr>
-            <tr><th scope="row">Studio apartment<br>Bethlehem · $1,300<br>“Pet policy not stated.”</th><td>70 / 100</td><td>Location aligned; bed count may align.</td></tr>
-            <tr><th scope="row">Garden apartment<br>Easton · $950<br>“Pet policy not stated.”</th><td>45 / 100</td><td>“Matched on housing subtype and location.” This is the fallback’s generic text, despite no matching location.</td></tr>
-          </tbody>
-        </table>
-        <details class="historical-results">
-          <summary>Why did a studio receive a bedroom bonus?</summary>
-          <p>The fallback starts at 45, adds 15 for a location mention, 10 for the requested bedroom digit anywhere in the text, and 8 per must-have phrase. The “1” in “$1,300” triggers the bedroom bonus. It does not enforce the budget or verify availability.</p>
-          <p>The processor’s code keeps candidates scoring at least 50 and sorts them highest first. Applying that rule to the sample leaves the one-bedroom and the studio.</p>
-        </details>
-        <p class="explorer-result"><strong>The next quality gate:</strong> structured bedroom and budget checks, evidence-specific explanations, and independent availability verification. These scores describe a prototype fallback, not measured recommendation accuracy.</p>
-      </div></div>
-      <div id="formsby-scope" class="explorer-panel" data-explorer-panel>
-        <h4>Project history</h4>
-        <table class="evidence-table">
-          <caption>Implementation and planned work</caption>
-          <thead><tr><th scope="col">Stage</th><th scope="col">Evidence and boundary</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">Original Python prototype</th><td>City/category lookups, persistent lead IDs and parent-linked match IDs. Historical selector debugging recovered five full-text candidates. File-based payment flags simulated unlocking saved text.</td></tr>
-            <tr><th scope="row">Later housing application</th><td>Source contains authenticated requests, run records, source adapters, URL deduplication, evaluations and private latest-run results. The ranking panel runs through one part of that build.</td></tr>
-            <tr><th scope="row">Original design, still broader than this build</th><td>Prepare a match packet before payment and deliver that exact packet by persistent ID. The later housing code instead dispatches processing after payment when billing is enabled. Completed paid delivery, more categories and private conversations remain future work.</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="explorer-foot">The processor and ranking examples use the March 15, 2026 source snapshot (<code>d61dc649</code>). Neither is a production search, a customer outcome or a match-quality benchmark.</p>
-    </section>
-    <div class="case-grid">
-      <div class="case-prose">
-        <p>In the Python prototype, I built city and category lookups, persistent lead IDs and match IDs linked to their original request. I designed discovery, interpretation, matching and communication as separate stages so category-specific rules could change without duplicating the whole workflow. When a source returned HTML but no records, I inspected its structure, corrected outdated selectors and recovered five candidates with full text and source URLs.</p>
-        <p>The harder problem was deciding what counted as a useful match. A directory link or a plausible description wasn’t enough. I wanted a specific option with enough source information for someone to act on. That requirement led me toward fetching and evaluating individual offers, keeping the original request attached, and recording why a candidate was selected.</p>
-        <p>The housing build brought those ideas into an authenticated Next.js/PostgreSQL application: structured intake, search planning, public-web adapters, candidate evaluation, private results and background dispatch. I added payment-linked processing and corrected the results endpoint to select the latest run’s evaluations. Beyond housing, I want to reuse the core for selected difficult decisions and eventually route people toward organizations and aid through Formsby For Good. Those categories and partnerships remain future work.</p>
-      </div>
-    </div>
-    <div class="case-prose case-summary">
-      <p><strong>Early delivery design.</strong> I wanted someone paying for a match to receive the specific information prepared for their request. I designed a saved match packet tied to a persistent ID so checkout would unlock those same details without running the search again. The Python prototype included file-based unlock logic. The later housing app instead starts processing after payment. Completing the original delivery flow, expanding categories and adding private conversations remain part of the broader vision.</p>
-    </div>
-
-    <p class="case-foot">Housing prototype · Last code update March 2026 · Python, Next.js, PostgreSQL, Prisma, Inngest and Stripe</p>
-  </div>
-</section>
-
-<section class="chapter about" id="about" aria-labelledby="about-title">
-  <div class="frame about-layout">
-    <h2 id="about-title">About me</h2>
-    <div class="case-prose">
-      <p class="about-lead">I liked the work at Cardinal best when I could take a problem back to my desk and come back with something the crew could use.</p>
-      <p>Sometimes that meant an Excel tracker we could pull up at the end of a shift. At Lehigh it meant figuring out how to make an 80-inch gear out of pieces we could actually cut in the shop. I like getting far enough into a design that I can see which of my ideas hold up.</p>
-      <p>I’m looking for work where I can build the tools engineers and operators use to do their jobs. I like moving between a spreadsheet, a piece of software and a CAD model to get there.</p>
-    </div>
-  </div>
-</section>
-
-<section class="chapter close" id="resume" aria-labelledby="resume-title">
-  <div class="frame">
-    <h2 id="resume-title">Résumé &amp; contact</h2>
-    <p class="deck">I’m looking for full-time, U.S. remote work in engineering automation, internal tools, systems integration or product engineering starting January 2027. At Lehigh, I expect to complete coursework in December 2026 and receive my degree in January 2027.</p>
-    <div class="contact"><a class="primary" href="resume.pdf">View résumé ↗</a><a href="mailto:dylanbecc123@gmail.com">Email me</a><a href="https://www.linkedin.com/in/dylan-becchetti-637535278/">LinkedIn ↗</a><a href="https://github.com/formsby-systems/engineering-portfolio">GitHub ↗</a></div>
-  </div>
+  <p>Full-time or contract-to-hire, U.S. remote.</p>
 </section>
 </main>
-<footer><span>Dylan Becchetti · Engineering portfolio</span><a href="#top">Back to top ↑</a></footer>
+<footer id="contact" class="foot">
+  <h2>Contact</h2>
+  <p>Bethlehem, Pennsylvania. Available for U.S. remote work from January 2027.</p>
+  <p class="links"><a href="mailto:dylanbecc123@gmail.com">dylanbecc123@gmail.com</a><a href="https://www.linkedin.com/in/dylan-becchetti-637535278/">LinkedIn</a><a href="https://github.com/formsby-systems">GitHub</a><a href="resume.pdf">Résumé (PDF)</a></p>
+</footer>
+<script>
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){const v=document.getElementById('gears');v&&v.play().catch(()=>{});}
+</script>
 </body>
 </html>

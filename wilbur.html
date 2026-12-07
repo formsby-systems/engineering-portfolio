@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kinetic Wilbur: case study by Dylan Becchetti</title>
+<meta name="description" content="A suspended planetary gear sculpture, about 80 inches across, that spins and orbits six signs inside Lehigh’s Wilbur Powerhouse.">
+<link rel="canonical" href="https://formsby-systems.github.io/engineering-portfolio/wilbur.html">
+<meta property="og:title" content="Kinetic Wilbur: case study by Dylan Becchetti">
+<meta property="og:description" content="A suspended planetary gear sculpture, about 80 inches across, that spins and orbits six signs inside Lehigh’s Wilbur Powerhouse.">
+<meta property="og:url" content="https://formsby-systems.github.io/engineering-portfolio/wilbur.html">
+<meta property="og:image" content="https://formsby-systems.github.io/engineering-portfolio/assets/wilbur-poster.jpg">
+<link rel="icon" href="assets/mark.svg">
+<link rel="preload" href="assets/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="name" href="index.html">Dylan Becchetti</a><nav aria-label="Main"><a href="index.html#work">Work</a><a href="index.html#looking">What I want</a><a href="index.html#contact">Contact</a><a class="resume" href="resume.pdf">Résumé</a></nav></header>
+<main id="main">
+<article class="case">
+  <p class="back"><a href="index.html#work">All work</a></p>
+  <h1>Kinetic Wilbur</h1>
+  <p class="lede">A suspended planetary gear sculpture, about 80 inches across, that spins and orbits six signs inside Lehigh’s Wilbur Powerhouse.</p>
+  <dl class="facts"><div><dt>Role</dt><dd>Led mechanical CAD on a year-long team capstone</dd></div><div><dt>Tools</dt><dd>OpenSCAD, CNC profiles, 3D-printed test assemblies</dd></div><div><dt>Status</dt><dd>In fabrication</dd></div></dl>
+  <figure class="photo"><img src="assets/wilbur-cnc-gears-840.webp" alt="CNC-cut plywood ring gear, sun and six planet gears laid out on pavement" loading="lazy"><figcaption>Our cut ring, sun and six planet gears before assembly.</figcaption></figure>
+  <h2>The problem</h2>
+  <p>Visitors should be able to look up and see where the motion comes from. That put the whole gear train on display, overhead, and set the constraints: safety, installation space, noise, maintenance, cost and what Lehigh’s machines could make. We gathered those from students, faculty, tour guides and sponsor reviews.</p>
+  <h2>What I built</h2>
+  <p>Parametric OpenSCAD models of the full mechanism: a fixed sun, six planets that each turn a sign, a carrier that takes them around, and an externally driven ring with a 10:1 drive reduction.</p><figure class=""><img src="assets/wilbur-bridge-eye-level.webp" alt="CAD view of the sculpture seen from a bridge railing inside the building" loading="lazy"><figcaption>Placement study: the view from the Powerhouse bridge.</figcaption></figure>
+  <h2>What went wrong, and how I got past it</h2>
+  <section class="snag"><h3>The first concept did too much</h3><p>My early design lifted the figures with a wave cam on a lower frame. We dropped the vertical motion and the frame and hung the mechanism from above, keeping spin and orbit in clear view.</p></section><section class="snag"><h3>The ring supports were too loud</h3><p>The team tried steel and nylon ball transfers. Both were noisier than we wanted. Brian Slocum favored wheels and suggested a wider plywood band with staggered seams, and I carried that into the ring, the CNC profiles and the motor position.</p></section><section class="snag"><h3>Building an 80-inch ring from plywood</h3><p>Four identical half-rings make two layers. Turning the top layer 90 degrees staggers the seams, and widening the band left the tooth profile unchanged.</p></section><section class="snag"><h3>The carrier needed to be stiffer</h3><p>We moved from plywood to paired steel tubes, a welded hub and cable stays. Our team’s earlier finite element study predicted 0.94 mm of support deflection without stays and 0.41 mm with them.</p></section><section class="snag"><h3>A real part did not match the drawing</h3><p>The sleeve measured about 1.02 inches across. The first gear had to be sanded to fit, so later cuts got more bore clearance.</p></section>
+  <h2>The design in CAD</h2><figure class=""><img src="assets/wilbur-ring.webp" alt="Two-layer ring gear drawing built from four half pieces" loading="lazy"><figcaption>Ring layup from four half-cuts.</figcaption></figure><figure class=""><img src="assets/wilbur-review-carrier.webp" alt="Six paired steel tube arms with a welded hub and cable stays" loading="lazy"><figcaption>Carrier with cable stays.</figcaption></figure><figure><video controls muted playsinline preload="none" poster="assets/wilbur-review-exploded.webp"><source src="assets/wilbur-review-exploded.mp4" type="video/mp4"></video><figcaption>Exploded study of the main assemblies.</figcaption></figure>
+  <h2>Where it stands</h2>
+  <div class="status"><p>Gears are cut and the first planet unit is assembled. Wheel clearance, a trial fit of the revised bearing stack and review of the overhead installation are still open. It has not been installed.</p></div>
+  <p class="next">Next: <a href="formsby.html">Formsby</a></p>
+</article>
+</main>
+<footer id="contact" class="foot">
+  <h2>Contact</h2>
+  <p>Bethlehem, Pennsylvania. Available for U.S. remote work from January 2027.</p>
+  <p class="links"><a href="mailto:dylanbecc123@gmail.com">dylanbecc123@gmail.com</a><a href="https://www.linkedin.com/in/dylan-becchetti-637535278/">LinkedIn</a><a href="https://github.com/formsby-systems">GitHub</a><a href="resume.pdf">Résumé (PDF)</a></p>
+</footer>
+
+</body>
+</html>

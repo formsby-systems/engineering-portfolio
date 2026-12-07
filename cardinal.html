@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cardinal Glass: case study by Dylan Becchetti</title>
+<meta name="description" content="Production reporting and shop-floor organization across three summers at a glass manufacturer.">
+<link rel="canonical" href="https://formsby-systems.github.io/engineering-portfolio/cardinal.html">
+<meta property="og:title" content="Cardinal Glass: case study by Dylan Becchetti">
+<meta property="og:description" content="Production reporting and shop-floor organization across three summers at a glass manufacturer.">
+<meta property="og:url" content="https://formsby-systems.github.io/engineering-portfolio/cardinal.html">
+<meta property="og:image" content="https://formsby-systems.github.io/engineering-portfolio/assets/wilbur-poster.jpg">
+<link rel="icon" href="assets/mark.svg">
+<link rel="preload" href="assets/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="name" href="index.html">Dylan Becchetti</a><nav aria-label="Main"><a href="index.html#work">Work</a><a href="index.html#looking">What I want</a><a href="index.html#contact">Contact</a><a class="resume" href="resume.pdf">Résumé</a></nav></header>
+<main id="main">
+<article class="case">
+  <p class="back"><a href="index.html#work">All work</a></p>
+  <h1>Cardinal Glass</h1>
+  <p class="lede">Production reporting and shop-floor organization across three summers at a glass manufacturer.</p>
+  <dl class="facts"><div><dt>Role</dt><dd>Continuous Improvement Engineering Intern (2024, 2025), Engineering Intern (2023)</dd></div><div><dt>Tools</dt><dd>Excel/VBA, Smartsheet, Minitab, AutoCAD</dd></div><div><dt>Location</dt><dd>St. Louis Park, Minnesota</dd></div></dl>
+  <figure><div class="mock" role="img" aria-label="Example weekly report built from fictional records: 42 units inspected, 12 failed"><p class="mock-head"><strong>Week of June 5</strong><span>42 inspected, 12 failed</span></p><div class="bar"><span>Particle, surface</span><i style="width:100%"></i><b>6</b></div><div class="bar"><span>Coating, pinholes</span><i style="width:50%"></i><b>3</b></div><div class="bar"><span>Handling, scratch</span><i style="width:50%"></i><b>3</b></div><p class="mock-note">Fictional records showing how the report works</p></div><figcaption>The weekly report, rebuilt with fictional records. <a href="assets/cardinal-demo.html">Try the full reconstruction</a>.</figcaption></figure>
+  <h2>The problem</h2>
+  <p>The information for a weekly review lived in separate places: an inspection log, end-of-day production blocks, yield workbooks and work orders. Someone had to find the right rows, copy counts and check the math. Whatever replaced the copying had to work with the worksheets people already knew.</p>
+  <h2>What I built</h2>
+  <ul><li>A self-directed daily production tracker for an R&amp;D line, shaped with the engineers and operators who would read it at shift debrief.</li><li>A weekly scorecard that reads the production date inside each unit ID, pulls that week from a log of more than 10,000 units and ranks the primary defects.</li><li>Production time, process yield and work-order delivery risk in the same weekly view.</li></ul>
+  <h2>What went wrong, and how I got past it</h2>
+  <section class="snag"><h3>A yield figure was ignoring readings</h3><p>The lookup depended on row position, so extra readings in a week were skipped. I changed it to take every reading between the week’s two dates and average them.</p></section><section class="snag"><h3>Copying a week broke what people relied on</h3><p>The end-of-day report ran hundreds of columns wide, with formulas and comments in the cells. Instead of copying values out, I made the selector jump to that week in place.</p></section><section class="snag"><h3>Downtime could be counted against the line twice</h3><p>A late start can already be written down as downtime. The calculation assigns downtime to the late start first, then an early finish, and subtracts only what is left.</p></section><section class="snag"><h3>The same part had different IDs</h3><p>Purchasing and inventory records did not match. In Smartsheet I standardized part numbers, flagged duplicates and missing records, and added a maintenance view without changing how purchasing entered orders.</p></section><section class="snag"><h3>Airflow readings showed losses that were not there</h3><p>I measured cleanroom outlets with a capture hood and micromanometer. Blank follow-up cells were being treated as zero, which looked like lost airflow.</p></section>
+  <h2>Two more pieces of the work</h2><figure class=""><img src="assets/cardinal-inventory-view.svg" alt="Purchase order log beside a calculated inventory list with replacement status" loading="lazy"><figcaption>Purchasing and inventory side by side. Reconstruction with made-up parts.</figcaption></figure><figure class=""><img src="assets/cardinal-airflow.svg" alt="Bar chart of airflow change at twenty outlets, with large increases and decreases" loading="lazy"><figcaption>The average barely moved while single outlets changed a lot. Reconstruction with made-up readings.</figcaption></figure>
+  <h2>Where it stands</h2>
+  <div class="status"><p>Coworkers used the daily tracker at their end-of-day meeting. Scheduled refresh on the weekly scorecard stayed unreliable, so a saved week shows its last successful update.</p><p>I also wrote illustrated assembly instructions for customer samples and planned spare-parts storage, inventory templates and rack signage across 14 warehouse locations.</p></div>
+  <p class="next">Next: <a href="wilbur.html">Kinetic Wilbur</a></p>
+</article>
+</main>
+<footer id="contact" class="foot">
+  <h2>Contact</h2>
+  <p>Bethlehem, Pennsylvania. Available for U.S. remote work from January 2027.</p>
+  <p class="links"><a href="mailto:dylanbecc123@gmail.com">dylanbecc123@gmail.com</a><a href="https://www.linkedin.com/in/dylan-becchetti-637535278/">LinkedIn</a><a href="https://github.com/formsby-systems">GitHub</a><a href="resume.pdf">Résumé (PDF)</a></p>
+</footer>
+
+</body>
+</html>

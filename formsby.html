@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Formsby: case study by Dylan Becchetti</title>
+<meta name="description" content="Tell it what you are looking for once. It keeps checking and tells you when something fits.">
+<link rel="canonical" href="https://formsby-systems.github.io/engineering-portfolio/formsby.html">
+<meta property="og:title" content="Formsby: case study by Dylan Becchetti">
+<meta property="og:description" content="Tell it what you are looking for once. It keeps checking and tells you when something fits.">
+<meta property="og:url" content="https://formsby-systems.github.io/engineering-portfolio/formsby.html">
+<meta property="og:image" content="https://formsby-systems.github.io/engineering-portfolio/assets/wilbur-poster.jpg">
+<link rel="icon" href="assets/mark.svg">
+<link rel="preload" href="assets/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="name" href="index.html">Dylan Becchetti</a><nav aria-label="Main"><a href="index.html#work">Work</a><a href="index.html#looking">What I want</a><a href="index.html#contact">Contact</a><a class="resume" href="resume.pdf">Résumé</a></nav></header>
+<main id="main">
+<article class="case">
+  <p class="back"><a href="index.html#work">All work</a></p>
+  <h1>Formsby</h1>
+  <p class="lede">Tell it what you are looking for once. It keeps checking and tells you when something fits.</p>
+  <dl class="facts"><div><dt>Role</dt><dd>Founder, product and development</dd></div><div><dt>Built with</dt><dd>Next.js, PostgreSQL, Prisma, Inngest, Python for the first prototype</dd></div><div><dt>Live</dt><dd><a href="https://formsby.org">formsby.org</a></dd></div></dl>
+  <figure class=""><img src="assets/formsby-watch.webp" alt="A locket search brief beside a five-day log: no match, new match, repeat skipped, price drop, source not confirmed" loading="lazy"><figcaption>The product’s five-day demo. The listings are examples.</figcaption></figure>
+  <h2>The problem</h2>
+  <p>I started sketching Formsby during breaks and lunches at Cardinal. What someone needs is often posted somewhere they are not looking. Finding it means re-checking the same sites, and most visits show nothing new.</p>
+  <h2>What I built</h2>
+  <p>A first Python prototype separated discovery, interpretation, matching and communication into stages. I then built a signed-in housing search, and the current version widens the request to a place to live, a car, a specific item or something else. Results link to their source and say what to check before relying on them.</p>
+  <h2>What went wrong, and how I got past it</h2>
+  <section class="snag"><h3>A search returned nothing, but the page had listings</h3><p>I traced the empty result to outdated page selectors and restored full-text extraction. It taught me that fetching a page, reading it and producing a useful match are three separate things to check.</p></section><section class="snag"><h3>A broken source looked the same as no matches</h3><p>A run is now recorded as complete, partial or failed. Partial runs keep the matches they did find, and an empty complete run says there was nothing.</p></section><section class="snag"><h3>Daily checking can turn into spam</h3><p>The first check sets a baseline. After that, only a new match or a real price drop raises an alert (at least $5 and 5%). Repeats and stale listings stay quiet.</p></section><section class="snag"><h3>Every check costs money to run</h3><p>Each check reserves a budget before it starts, with a per-check limit, a total limit, a cap on model calls and a block on running the same day twice.</p></section><section class="snag"><h3>Web pages are untrusted input</h3><p>Neither page text nor a model can choose which source to call, who to contact or what link to open.</p></section>
+  
+  <h2>Where it stands</h2>
+  <div class="status"><p>The free first check and the sample-day demo are public. The daily watch pass is listed with checkout turned off. No customers or revenue yet. I am building it alongside Operalith, with a longer-term aim of using the same engine to point people to free local help.</p></div>
+  <p class="next">Next: <a href="operalith.html">Operalith</a></p>
+</article>
+</main>
+<footer id="contact" class="foot">
+  <h2>Contact</h2>
+  <p>Bethlehem, Pennsylvania. Available for U.S. remote work from January 2027.</p>
+  <p class="links"><a href="mailto:dylanbecc123@gmail.com">dylanbecc123@gmail.com</a><a href="https://www.linkedin.com/in/dylan-becchetti-637535278/">LinkedIn</a><a href="https://github.com/formsby-systems">GitHub</a><a href="resume.pdf">Résumé (PDF)</a></p>
+</footer>
+
+</body>
+</html>
