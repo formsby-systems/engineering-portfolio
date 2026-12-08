@@ -45,7 +45,7 @@ figcaption{font-size:.88rem;color:var(--muted);margin-top:8px}
 .pfr dt.r{margin-right:-14px;padding-right:14px}
 .more{font-weight:650}
 .looking{padding:56px 0 0}
-.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:22px}
+.cols{display:grid;grid-template-columns:repeat(2,1fr);gap:32px;margin-top:22px}
 .cols p{color:var(--muted)}
 .foot{margin-top:72px;padding:32px 0 56px;border-top:3px solid var(--ink)}
 .links{display:flex;gap:24px;flex-wrap:wrap;font-weight:650}
