@@ -21,7 +21,7 @@
 <section class="hero">
   <div>
     <h1>I find where work gets stuck, then build the fix.</h1>
-    <p class="lede">I’m a mechanical engineer with three summers at Cardinal Glass. I build AI-assisted workflows and software around real operations, and I design hardware in CAD.</p>
+    <p class="lede">I’m a mechanical engineer with three summers at Cardinal Glass. I build workflows and software around real operations using AI tools, and I design hardware in CAD.</p>
     <p class="avail">Finishing at Lehigh. Looking for remote work starting January 2027.</p>
     <p class="actions"><a class="button" href="resume.pdf">Read my résumé</a><a href="mailto:dylanbecc123@gmail.com">Email me</a></p>
   </div>
@@ -49,7 +49,8 @@
     <p class="kind">A multi-agent engineering platform. Working private system, in active development.</p>
     <dl class="pfr">
       <dt>Problem</dt><dd>AI coding agents working alone overspend on easy tasks, claim success without proof, and have nobody checking their work.</dd>
-      <dt>What I did</dt><dd>Designed the architecture: a role hierarchy enforced in code (a Claude boss per project, a local Codex lead manager, department managers, and low-cost API, Codex and Claude workers that each write one bounded patch), spend caps with live usage meters, and approval gates. Only the Release department is staffed on this project so far; the lead covers the rest. In the gated release lane, nothing merges unless the full test suite runs in a clean environment with no new failures and a separate reviewer agent approves that exact commit. I set the requirements and made the go/no-go calls; AI agents wrote the code.</dd>
+      <dt>What I did</dt><dd>Designed the architecture: a role hierarchy enforced in code (a Claude boss per project, a local Codex lead manager, department managers, and low-cost API, Codex and Claude workers that each write one bounded patch), spend caps with live usage meters, and approval gates. Only the Release department is staffed on this project so far; the lead covers the rest. In the gated release lane, nothing merges unless the full test suite runs in a clean environment with no new failures and a separate reviewer agent approves that exact commit. I designed the roles and gates, set the requirements and make the go/no-go calls. Built using AI tools.</dd>
+      <dt>What went wrong, and the fix</dt><dd>The first release failed because some tests read my own home folder, so the gate now runs everything in a clean environment. A model with no limits used up a usage quota, so models now come from an approved list and spend is capped.</dd>
       <dt>Built with</dt><dd>MCP servers, secret custody on the controller so raw keys stay out of prompts, Modal sandboxes for small isolated test runs, and a DigitalOcean server for the spend ledger and API-worker calls.</dd>
       <dt class="r">Result</dt><dd class="r">About 2,000 automated tests, and 14 gated releases to GitHub in December 2026, each approved by the reviewer on the exact commit. Reviewer verdicts so far: 78 blocks and 15 approvals. On 16 small matched tasks, both the platform and direct Codex were accepted 16 of 16, and the platform's worker tokens were about 7% of Codex's; that comparison leaves out the boss and manager tokens. On a held-out set that counts manager overhead, the platform used more tokens and was accepted 13 of 16 against 14 of 16. The code is private.</dd>
     </dl>
@@ -120,7 +121,7 @@
   <h2>What I want to do next</h2>
   <p>I bridge physical and operational workflows with AI automation. I want to take AI tools into messy real work and prove they hold up.</p>
   <div class="cols">
-    <div><h3>AI implementation and operations</h3><p>Turn a manual, error-prone process into a checked, AI-assisted workflow, configure and build what closes the gap, and test that it works before anyone relies on it.</p></div>
+    <div><h3>AI implementation and operations</h3><p>Turn a manual, error-prone process into a checked workflow built with AI tools, configure and build what closes the gap, and test that it works before anyone relies on it.</p></div>
     <div><h3>Operations and business systems</h3><p>Map how a process really runs, fix the data and tools around it, and make the change stick with the people doing the work.</p></div>
     <div><h3>Manufacturing and mechanical</h3><p>Continuous improvement, quality, process documentation and CAD design that can be done remotely.</p></div>
   </div>
