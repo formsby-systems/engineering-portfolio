@@ -30,7 +30,7 @@
   <p>While IT worked on a longer-term system, I volunteered to improve the scorecard. A lead engineer had built the team’s operations tracking in Excel with macros. He’d considered Power Automate and introduced me to it. We saw little benefit in switching when I could add the calculations to the sheets people already knew.</p>
   <h2>What I built</h2>
   <ul>
-    <li>I linked the weekly scorecard to a production log with over 10,000 entries. The early July version had 156 formulas linked directly to the log, three for each of 52 weeks. I put the calculations in helper rows below the main table. For one defect category, the table showed what percentage of all units had that defect and what percentage of failures it accounted for.</li>
+    <li>I linked the weekly scorecard to a production log with over 10,000 entries through more than 150 formulas, staging the pulled data in helper rows below the main table, so nobody had to copy counts by hand. It showed each defect as a share of all units and of all failures.</li>
     <li>I expanded the daily report to track planned and unplanned downtime by machine. For some machines, the report subtracted downtime from the elapsed time to show output per hour of actual operation.</li>
     <li>In meetings, I watched people scroll through a wide sheet to find a particular day. Later that summer, I added a date picker that took us straight to the day we wanted.</li>
     <li>Engineers used a separate spreadsheet to make one-off Pareto charts. I added a Pareto chart generator to the scorecard so we could pick a date range and choose which defects to compare during daily meetings.</li>
